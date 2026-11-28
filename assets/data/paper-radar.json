@@ -330,7 +330,11 @@
       "dateSource": "crossref:published-online",
       "matchedKeywords": [
         "floods"
-      ]
+      ],
+      "summaryZh": "新在哪里：把格陵兰冰盖排沙从“气候控制的连续过程”扩展为“气候背景叠加偶发高量洪水事件”，并用沉积岩芯识别出洪水层。\n有意思的现象：两个峡湾中洪水事件层可占研究时段沉积质量的20%和39%，单次事件输沙量可能超过流域正常年侵蚀量。\n怎么解释：作者以岩芯中事件层的沉积特征及离冰川由近到远的粒径变粗、分选变化梯度，解释为洪水相关沉积；这是基于沉积学证据的推断，摘要未证明具体洪水触发机制。\n为什么重要：提示冰盖排沙受气候强迫和气候二阶效应引发的偶发洪水共同控制，评估峡湾沉积、碳埋藏及冰下洪水频率时需计入这类高量事件。",
+      "summarySource": "crossref-abstract",
+      "summaryGeneratedAt": "2026-11-28T17:11:02Z",
+      "summaryPromptVersion": 3
     },
     {
       "id": "bcf698061f6c436c",
@@ -345,7 +349,11 @@
       "matchedKeywords": [
         "flood-human interaction",
         "floods"
-      ]
+      ],
+      "summaryZh": "新在哪里：把洪水预警信息流当作“自下而上”的本地传播网络来测绘，而非只看官方自上而下渠道；对全美东部6个社区做网络分析并给出可复制流程。\n有意思的现象：不同人口规模、地理和社会条件的社区形成了各自独特的“传播生态”，社交与本地媒体等渠道的使用方式存在差异，并暴露出各网络既有的强项与薄弱环节。\n怎么解释：作者用逐社区及两个聚合层级的网络分析，识别关键节点、实体与传播方式；摘要主要报告网络特征与强弱项，未给出机制或因果解释。\n为什么重要：为学者、实践者和社区伙伴提供可复制的预警传播网络测绘方法，用于发现信息流断点，改进洪水备灾、响应与社区韧性建设。",
+      "summarySource": "crossref-abstract",
+      "summaryGeneratedAt": "2026-11-28T17:11:06Z",
+      "summaryPromptVersion": 3
     },
     {
       "id": "1106446fc53ac29b",
@@ -1299,5 +1307,23 @@
   "backfillStats": {
     "status": "complete",
     "errors": []
+  },
+  "summaryPipeline": {
+    "lastGeneratedAt": "2026-11-28T17:11:06Z",
+    "lastCheckpointAt": "2026-11-28T17:11:06Z",
+    "generatedThisRun": 2,
+    "failedThisRun": 0,
+    "processedThisRun": 2,
+    "totalCandidatesThisRun": 2,
+    "sourceCounts": {
+      "crossref-abstract": 2
+    },
+    "mode": "question-led-four-point-guide-non-thinking",
+    "promptVersion": 3,
+    "maxAttemptsPerPaper": 10,
+    "failurePolicy": "continue-through-batch",
+    "thinkingMode": "disabled",
+    "checkpointEvery": 5,
+    "status": "complete"
   }
 }
