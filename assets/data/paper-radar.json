@@ -330,7 +330,11 @@
       "dateSource": "crossref:published-online",
       "matchedKeywords": [
         "floods"
-      ]
+      ],
+      "summaryZh": "新在哪里：这是对建筑单体尺度洪水韧性策略的系统综述，从953篇中筛出112篇，首次集中梳理其重要性、实施考量与有效性，并指出该领域尚缺公认的性能量化方法。\n有意思的现象：综述发现两个明显空白：一是没有统一方法量化建筑尺度洪水韧性的表现，二是关于人的韧性与财产层面韧性之间关系的研究很少。\n怎么解释：作者未做机制分析，而是归纳出结果质量取决于情境特异性，并建议纳入本地与土著知识；这属于综述层面的判断，非因果证据。\n为什么重要：它提示洪水风险评估与减灾决策不能只靠传统工程措施或搬迁，但要把建筑尺度韧性纳入评估，需先建立可比的性能量化方法和人—财产韧性的关联研究。",
+      "summarySource": "crossref-abstract",
+      "summaryGeneratedAt": "2026-11-29T17:10:46Z",
+      "summaryPromptVersion": 3
     },
     {
       "id": "eebeb7c660485a0f",
@@ -1194,5 +1198,23 @@
   "backfillStats": {
     "status": "complete",
     "errors": []
+  },
+  "summaryPipeline": {
+    "lastGeneratedAt": "2026-11-29T17:10:46Z",
+    "lastCheckpointAt": "2026-11-29T17:10:46Z",
+    "generatedThisRun": 1,
+    "failedThisRun": 0,
+    "processedThisRun": 1,
+    "totalCandidatesThisRun": 1,
+    "sourceCounts": {
+      "crossref-abstract": 1
+    },
+    "mode": "question-led-four-point-guide-non-thinking",
+    "promptVersion": 3,
+    "maxAttemptsPerPaper": 10,
+    "failurePolicy": "continue-through-batch",
+    "thinkingMode": "disabled",
+    "checkpointEvery": 5,
+    "status": "complete"
   }
 }
