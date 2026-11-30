@@ -330,7 +330,11 @@
       "dateSource": "crossref:published-online",
       "matchedKeywords": [
         "hydroclimate"
-      ]
+      ],
+      "summaryZh": "研究什么：在复合水文气候与水质压力下，河流溶解氧胁迫风险的概率评估及监测优先排序框架。\n为什么值得关注：多种压力叠加会放大河流低氧风险，概率化风险刻画与监测布点优先排序对管理决策有直接意义。",
+      "summarySource": "title-only",
+      "summaryGeneratedAt": "2026-11-30T16:05:50Z",
+      "summaryPromptVersion": 3
     },
     {
       "id": "443516c8f74af34b",
@@ -1193,5 +1197,23 @@
   "backfillStats": {
     "status": "complete",
     "errors": []
+  },
+  "summaryPipeline": {
+    "lastGeneratedAt": "2026-11-30T16:05:50Z",
+    "lastCheckpointAt": "2026-11-30T16:05:50Z",
+    "generatedThisRun": 1,
+    "failedThisRun": 0,
+    "processedThisRun": 1,
+    "totalCandidatesThisRun": 1,
+    "sourceCounts": {
+      "title-only": 1
+    },
+    "mode": "question-led-four-point-guide-non-thinking",
+    "promptVersion": 3,
+    "maxAttemptsPerPaper": 10,
+    "failurePolicy": "continue-through-batch",
+    "thinkingMode": "disabled",
+    "checkpointEvery": 5,
+    "status": "complete"
   }
 }
