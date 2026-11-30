@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-29T17:10:42Z",
+  "generatedAt": "2026-11-30T16:05:40Z",
   "timezone": "Asia/Shanghai",
-  "targetDate": "2026-11-29",
+  "targetDate": "2026-11-30",
   "windowDays": 30,
   "keywords": [
     "river modeling",
@@ -16,16 +16,6 @@
     "description": "Curated geoscience, hydrology, climate and Earth-observation journals, plus Nature, Science and PNAS."
   },
   "crawlHistory": {
-    "2026-10-31": {
-      "status": "success",
-      "source": "google-scholar+crossref",
-      "crawledAt": "2026-11-01T01:18:38Z",
-      "paperCount": 1,
-      "scannedScholarResults": 106,
-      "scannedCrossrefResults": 375,
-      "errors": [],
-      "supplementErrors": []
-    },
     "2026-11-01": {
       "status": "success",
       "source": "google-scholar+crossref",
@@ -315,9 +305,33 @@
       "scannedCrossrefResults": 95,
       "errors": [],
       "supplementErrors": []
+    },
+    "2026-11-30": {
+      "status": "success",
+      "source": "google-scholar+crossref",
+      "crawledAt": "2026-11-30T16:05:40Z",
+      "paperCount": 1,
+      "scannedScholarResults": 110,
+      "scannedCrossrefResults": 682,
+      "errors": [],
+      "supplementErrors": []
     }
   },
   "papers": [
+    {
+      "id": "2a457c1bc5852a4a",
+      "title": "A Physics-Informed Probabilistic Framework for River Oxygen-Stress Risk and Monitoring Prioritisation Under Compound Hydroclimatic and Water-Quality Pressures",
+      "journal": "Water Resources Management",
+      "authors": "Veysel Süleyman Yavuz",
+      "link": "https://doi.org/10.1007/s11269-026-04951-2",
+      "doi": "10.1007/s11269-026-04951-2",
+      "publicationDate": "2026-11-30",
+      "datePrecision": "day",
+      "dateSource": "crossref:published-online",
+      "matchedKeywords": [
+        "hydroclimate"
+      ]
+    },
     {
       "id": "443516c8f74af34b",
       "title": "Flood Resilience for Existing Buildings: A Review of Practices, Challenges and Performance Assessment Methods",
@@ -1168,53 +1182,16 @@
       "summarySource": "publisher-description",
       "summaryGeneratedAt": "2026-11-02T16:29:07Z",
       "summaryPromptVersion": 3
-    },
-    {
-      "id": "527ee854c847028b",
-      "title": "Integrating Information From Hydrologic Models and SWOT Remote Sensing Measurements to Estimate Discharge Across River Networks",
-      "journal": "Water Resources Research",
-      "authors": "M. T. Durand, D. Gomez, T. M. Pavelsky, S. Coss, P. Bates, D. Bjerklie, C. David, R. W. Dudley, R. P. d. M. Frasson, P. A. Garambois, C. J. Gleason, K. Larnier, P. O. Malaterre, J. Monnier, H. Oubanas, T. Simmons, L. C. Smith, N. Tebladi, M. J. Tourian, Y. Zhang",
-      "link": "https://doi.org/10.1029/2025wr042313",
-      "doi": "10.1029/2025wr042313",
-      "publicationDate": "2026-10-31",
-      "datePrecision": "day",
-      "dateSource": "crossref:published-online",
-      "matchedKeywords": [
-        "river modeling",
-        "river remote sensing"
-      ],
-      "summaryZh": "新在哪里：提出一种解析算法，把流域尺度的质量守恒（时间平均的SWOT流量与区域化径流）耦合进SWOT流量反演，用来削减全球水文模型带入的系统偏差，而不只是做单点校正。\n有意思的现象：算法效果取决于空间偏差：Willamette和上俄亥俄流域空间偏差近零时归一化误差中位数降到15%和12%，而空间偏差约60%的卢瓦尔河流域误差不降，说明空间偏差是时间序列偏差的瓶颈。\n怎么解释：作者用质量守恒把时间平均的SWOT流量与区域化径流估计联系起来，以空间无偏为前提做解析约束；这是基于守恒关系的推断，摘要未给出偏差来源的因果机制，只表明空间偏差大小与改进效果相关。\n为什么重要：指出流域尺度空间偏差是SWOT流量时间序列偏差的关键限制，若全球空间偏差总体可控，SWOT在无测站流域也可能达到30%误差目标，从而改进全球水量平衡估算。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-11-01T01:18:43Z",
-      "summaryPromptVersion": 3
     }
   ],
   "backfillVersion": 2,
-  "backfillCompletedAt": "2026-11-29T17:10:42Z",
+  "backfillCompletedAt": "2026-11-30T16:05:40Z",
   "backfillRange": {
-    "from": "2026-10-31",
-    "to": "2026-11-29"
+    "from": "2026-11-01",
+    "to": "2026-11-30"
   },
   "backfillStats": {
     "status": "complete",
     "errors": []
-  },
-  "summaryPipeline": {
-    "lastGeneratedAt": "2026-11-29T17:10:46Z",
-    "lastCheckpointAt": "2026-11-29T17:10:46Z",
-    "generatedThisRun": 1,
-    "failedThisRun": 0,
-    "processedThisRun": 1,
-    "totalCandidatesThisRun": 1,
-    "sourceCounts": {
-      "crossref-abstract": 1
-    },
-    "mode": "question-led-four-point-guide-non-thinking",
-    "promptVersion": 3,
-    "maxAttemptsPerPaper": 10,
-    "failurePolicy": "continue-through-batch",
-    "thinkingMode": "disabled",
-    "checkpointEvery": 5,
-    "status": "complete"
   }
 }
