@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-30T16:05:40Z",
+  "generatedAt": "2026-12-01T16:40:09Z",
   "timezone": "Asia/Shanghai",
-  "targetDate": "2026-11-30",
+  "targetDate": "2026-12-01",
   "windowDays": 30,
   "keywords": [
     "river modeling",
@@ -16,16 +16,6 @@
     "description": "Curated geoscience, hydrology, climate and Earth-observation journals, plus Nature, Science and PNAS."
   },
   "crawlHistory": {
-    "2026-11-01": {
-      "status": "success",
-      "source": "google-scholar+crossref",
-      "crawledAt": "2026-11-02T01:40:11Z",
-      "paperCount": 0,
-      "scannedScholarResults": 106,
-      "scannedCrossrefResults": 1336,
-      "errors": [],
-      "supplementErrors": []
-    },
     "2026-11-02": {
       "status": "success",
       "source": "google-scholar+crossref",
@@ -315,9 +305,61 @@
       "scannedCrossrefResults": 682,
       "errors": [],
       "supplementErrors": []
+    },
+    "2026-12-01": {
+      "status": "success",
+      "source": "google-scholar+crossref",
+      "crawledAt": "2026-12-01T16:40:09Z",
+      "paperCount": 3,
+      "scannedScholarResults": 110,
+      "scannedCrossrefResults": 1505,
+      "errors": [],
+      "supplementErrors": []
     }
   },
   "papers": [
+    {
+      "id": "d2b9821a0888ffea",
+      "title": "Remote Sensing of Soil Condition Assessment and Degradation Drivers Monitoring",
+      "journal": "Remote Sensing",
+      "authors": "Xiangyu Ge, Jianli Ding, Danlin Yu",
+      "link": "https://doi.org/10.3390/rs18234169",
+      "doi": "10.3390/rs18234169",
+      "publicationDate": "2026-12-01",
+      "datePrecision": "day",
+      "dateSource": "crossref:published-online",
+      "matchedKeywords": [
+        "river remote sensing"
+      ]
+    },
+    {
+      "id": "8c8424b679903006",
+      "title": "Mapping uncertainty in flood impacts: a multi-source assessment and catalogue of simulated, remotely sensed and reported floods in Europe",
+      "journal": "Natural Hazards and Earth System Sciences",
+      "authors": "Lorenzo Scarpellini, Andrea Ficchì, Claudia D'Angelo, Andrea Betterle, Peter Salamon, Andrea Castelletti",
+      "link": "https://doi.org/10.5194/nhess-26-6257-2026",
+      "doi": "10.5194/nhess-26-6257-2026",
+      "publicationDate": "2026-12-01",
+      "datePrecision": "day",
+      "dateSource": "crossref:published-online",
+      "matchedKeywords": [
+        "floods"
+      ]
+    },
+    {
+      "id": "ab5eb70bac9604f1",
+      "title": "Floodplain Mapping and Flood Damage Assessment Using Integrated HEC-RAS and GIS-Based Modelling",
+      "journal": "Water Resources Management",
+      "authors": "Rewa Bochare, Ruchi Kumre, Rakesh Shrivastava",
+      "link": "https://doi.org/10.1007/s11269-026-04949-w",
+      "doi": "10.1007/s11269-026-04949-w",
+      "publicationDate": "2026-12-01",
+      "datePrecision": "day",
+      "dateSource": "crossref:published-online",
+      "matchedKeywords": [
+        "floods"
+      ]
+    },
     {
       "id": "2a457c1bc5852a4a",
       "title": "A Physics-Informed Probabilistic Framework for River Oxygen-Stress Risk and Monitoring Prioritisation Under Compound Hydroclimatic and Water-Quality Pressures",
@@ -1189,31 +1231,13 @@
     }
   ],
   "backfillVersion": 2,
-  "backfillCompletedAt": "2026-11-30T16:05:40Z",
+  "backfillCompletedAt": "2026-12-01T16:40:09Z",
   "backfillRange": {
-    "from": "2026-11-01",
-    "to": "2026-11-30"
+    "from": "2026-11-02",
+    "to": "2026-12-01"
   },
   "backfillStats": {
     "status": "complete",
     "errors": []
-  },
-  "summaryPipeline": {
-    "lastGeneratedAt": "2026-11-30T16:05:50Z",
-    "lastCheckpointAt": "2026-11-30T16:05:50Z",
-    "generatedThisRun": 1,
-    "failedThisRun": 0,
-    "processedThisRun": 1,
-    "totalCandidatesThisRun": 1,
-    "sourceCounts": {
-      "title-only": 1
-    },
-    "mode": "question-led-four-point-guide-non-thinking",
-    "promptVersion": 3,
-    "maxAttemptsPerPaper": 10,
-    "failurePolicy": "continue-through-batch",
-    "thinkingMode": "disabled",
-    "checkpointEvery": 5,
-    "status": "complete"
   }
 }
