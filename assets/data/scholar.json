@@ -1,7 +1,7 @@
 {
   "profileUrl": "https://scholar.google.com/citations?user=jCA3MkfZkRoC&hl=en",
   "authorId": "jCA3MkfZkRoC",
-  "citations": 5934,
+  "citations": 5940,
   "hIndex": 37,
   "i10Index": 58,
   "history": [
@@ -39,9 +39,9 @@
     },
     {
       "year": 2026,
-      "citations": 1482
+      "citations": 1488
     }
   ],
-  "updatedAt": "2026-11-30T11:44:14Z",
+  "updatedAt": "2026-12-01T02:22:00Z",
   "source": "serpapi"
 }
