@@ -330,7 +330,11 @@
       "dateSource": "crossref:published-online",
       "matchedKeywords": [
         "river remote sensing"
-      ]
+      ],
+      "summaryZh": "新在哪里：摘要未明确说明相对既有工作的创新点，仅给出期刊介绍，未提供研究内容、数据或方法信息。\n有意思的现象：摘要未报告任何具体现象或结果，无法判断最反常或最值得记住的发现。\n怎么解释：摘要未给出机制解释或关键证据，无法说明作者如何将现象与机制联系起来。\n为什么重要：摘要未说明研究发现的具体意义，无法判断其对模型、预测、监测或风险评估的影响。",
+      "summarySource": "publisher-jsonld",
+      "summaryGeneratedAt": "2026-12-01T16:40:17Z",
+      "summaryPromptVersion": 3
     },
     {
       "id": "8c8424b679903006",
@@ -344,7 +348,11 @@
       "dateSource": "crossref:published-online",
       "matchedKeywords": [
         "floods"
-      ]
+      ],
+      "summaryZh": "新在哪里：首次把EFAS模拟洪水事件、GFM卫星淹没范围和Hanze灾情报告放到同一事件匹配框架下，系统比较三类数据在欧洲尺度上的洪涝影响差异，并给出可复用的模拟事件目录。\n有意思的现象：三类数据系统性互相矛盾——模拟偏大、偏多报大洪水损失，卫星漏掉短历时小洪水和城市洪水，灾报只覆盖有人口地区的事件子集，没有任何一方可当“真值”。\n怎么解释：作者用三种防洪保护情景对比，显示防洪假设显著改变模拟洪水频率、空间分布和损失，将其识别为主要不确定性来源；数据间差异主要通过事件匹配后的空间与量级对比呈现，属现象层面的一致性分析，未给出因果机制。\n为什么重要：说明大陆尺度洪水风险评估不能依赖单一数据源，需采用多数据集交叉比对并显式处理防洪假设与观测偏差，否则损失估计和区域风险排序可能被系统性误导。",
+      "summarySource": "crossref-abstract",
+      "summaryGeneratedAt": "2026-12-01T16:40:22Z",
+      "summaryPromptVersion": 3
     },
     {
       "id": "ab5eb70bac9604f1",
@@ -358,7 +366,11 @@
       "dateSource": "crossref:published-online",
       "matchedKeywords": [
         "floods"
-      ]
+      ],
+      "summaryZh": "研究什么：用HEC-RAS与GIS耦合建模绘制洪泛区范围，并据此评估洪水造成的损失。\n为什么值得关注：洪泛区制图与损失评估是洪水风险管理的基础环节，耦合水动力与空间分析可提升评估的空间精度。",
+      "summarySource": "title-only",
+      "summaryGeneratedAt": "2026-12-01T16:40:27Z",
+      "summaryPromptVersion": 3
     },
     {
       "id": "2a457c1bc5852a4a",
@@ -1239,5 +1251,25 @@
   "backfillStats": {
     "status": "complete",
     "errors": []
+  },
+  "summaryPipeline": {
+    "lastGeneratedAt": "2026-12-01T16:40:27Z",
+    "lastCheckpointAt": "2026-12-01T16:40:27Z",
+    "generatedThisRun": 3,
+    "failedThisRun": 0,
+    "processedThisRun": 3,
+    "totalCandidatesThisRun": 3,
+    "sourceCounts": {
+      "publisher-jsonld": 1,
+      "crossref-abstract": 1,
+      "title-only": 1
+    },
+    "mode": "question-led-four-point-guide-non-thinking",
+    "promptVersion": 3,
+    "maxAttemptsPerPaper": 10,
+    "failurePolicy": "continue-through-batch",
+    "thinkingMode": "disabled",
+    "checkpointEvery": 5,
+    "status": "complete"
   }
 }
