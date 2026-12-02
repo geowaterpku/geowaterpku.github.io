@@ -330,7 +330,11 @@
       "dateSource": "crossref:published-online",
       "matchedKeywords": [
         "floods"
-      ]
+      ],
+      "summaryZh": "新在哪里：首次把大气驱动与灌溉扩张的非稳态变化放在同一框架下，追踪印度河流域数十年洪水风险的演变，指出气候趋势与人类用水共同叠加。\n有意思的现象：大气湿润度近几十年由干转湿，降水增强之外，蒸发需求罕见下降，后者贡献了流域大部湿润趋势的至少一半。\n怎么解释：作者用机制模型把大气趋势与灌溉扩张联系起来，认为灌溉使干旱区变湿、土壤全年维持湿润，为极端洪水“预置”条件；这属于模型支持的机制解释，非因果证明。\n为什么重要：洪水风险不能只看降水，灌溉扩张可能放大气候变化的洪水后果，提示水土管理与洪水评估需纳入灌溉这一人为预条件因素。",
+      "summarySource": "crossref-abstract",
+      "summaryGeneratedAt": "2026-12-02T17:39:30Z",
+      "summaryPromptVersion": 3
     },
     {
       "id": "f4eaa482e2c4e2dc",
@@ -344,7 +348,11 @@
       "dateSource": "crossref:published-online",
       "matchedKeywords": [
         "floods"
-      ]
+      ],
+      "summaryZh": "新在哪里：首次用南极一年冰的实测雷达与雪冰观测，捕捉到降雪致淹水前后Ku波段回波变化，指出湿雪层可强反射并遮蔽冰面信号。\n有意思的现象：淹水后湿雪底层的Ku波段后向散射反而比未淹水冰面强2–25倍，强到足以掩盖下方海冰的回波。\n怎么解释：作者把强回波归因于湿雪层，并用北极三处旧观测和该点淹水前数据作对比支持；这属于观测对比与一致性证据，未证明因果机制。\n为什么重要：即便卫星足印内只有部分淹水，也可能让CryoSat-2或Sentinel-3波形误分类或使反演自由board偏移；反过来，这一强信号可用于识别淹水，帮助约束其对海冰质量平衡的贡献。",
+      "summarySource": "crossref-abstract",
+      "summaryGeneratedAt": "2026-12-02T17:39:34Z",
+      "summaryPromptVersion": 3
     },
     {
       "id": "d2b9821a0888ffea",
@@ -1224,5 +1232,23 @@
   "backfillStats": {
     "status": "complete",
     "errors": []
+  },
+  "summaryPipeline": {
+    "lastGeneratedAt": "2026-12-02T17:39:34Z",
+    "lastCheckpointAt": "2026-12-02T17:39:34Z",
+    "generatedThisRun": 2,
+    "failedThisRun": 0,
+    "processedThisRun": 2,
+    "totalCandidatesThisRun": 2,
+    "sourceCounts": {
+      "crossref-abstract": 2
+    },
+    "mode": "question-led-four-point-guide-non-thinking",
+    "promptVersion": 3,
+    "maxAttemptsPerPaper": 10,
+    "failurePolicy": "continue-through-batch",
+    "thinkingMode": "disabled",
+    "checkpointEvery": 5,
+    "status": "complete"
   }
 }
