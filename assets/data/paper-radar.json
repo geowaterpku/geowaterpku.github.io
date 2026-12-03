@@ -330,7 +330,11 @@
       "dateSource": "crossref:published-online",
       "matchedKeywords": [
         "global hydrology"
-      ]
+      ],
+      "summaryZh": "新在哪里：把“堤防河流仍泛滥、旁侧湿地与小河却干涸”当作一个可检验的水文悖论，用35年遥感、水位井与重力数据在同一冲积扇内统一诊断，指出堤防切断河流—洪泛平原联系可能是关键。\n有意思的现象：降雨1990–2024无趋势，但58%区域地表变湿显著下降、绿度反升46%；72%湿地像素仅高出最近河道0.25米，天然地形无法解释干涸，而地下水储量与湿地淹没年际同步。\n怎么解释：作者认为最可能机制是堤防把河流与洪泛平原断开，使洪水无法补给湿地和含水层；但明确说这是推断，确认因果仍需直接观测河流—洪泛平原交换。绿度与地下水趋势相反、年际不相关，则指向灌溉抽水增强。\n为什么重要：在洪泛平原补给本应最强的湿地区，地下水仍以约5厘米/年加深，说明含水层压力严重；2007–2008和2020–2021溃堤漫滩后储量回升，提示重新连通河流—洪泛平原可能帮助含水层恢复。",
+      "summarySource": "crossref-abstract",
+      "summaryGeneratedAt": "2026-12-03T21:38:42Z",
+      "summaryPromptVersion": 3
     },
     {
       "id": "398e959c02db6e29",
@@ -344,7 +348,11 @@
       "dateSource": "crossref:published-online",
       "matchedKeywords": [
         "floods"
-      ]
+      ],
+      "summaryZh": "新在哪里：首次用石笋与洞穴洪水沉积把2021年河南暴雨洪水放进7200年尺度，给出器测极端事件的地质参照点。\n有意思的现象：2021年洪水使洞内水位抬升逾3米、淹没高处的洞室，并在石笋上留下约7厘米厚的黏土质粉砂层；7200年来未发现可比的更老洪水沉积。\n怎么解释：作者以现代洪水沉积特征、洞穴几何和铀钍定年建立对应关系，指出沉积层位与2021年淹没一致；但更早沉积可能被侵蚀或改造，不能排除。\n为什么重要：说明这次洪水在数千年记录中罕见，并显示洞穴沉积可为评估器测期极端洪水提供千年背景，弥补仪器记录过短的局限。",
+      "summarySource": "crossref-abstract",
+      "summaryGeneratedAt": "2026-12-03T21:38:45Z",
+      "summaryPromptVersion": 3
     },
     {
       "id": "1899f54571f9b349",
@@ -358,7 +366,11 @@
       "dateSource": "crossref:published-online",
       "matchedKeywords": [
         "hydroclimate"
-      ]
+      ],
+      "summaryZh": "新在哪里：摘要未明确说明相对既有工作的创新点，仅表明论文研究塔里木绿洲扩张与丝路繁荣的关系。\n有意思的现象：摘要未给出具体结果，无法判断是否存在反常现象或最值得记住的发现。\n怎么解释：摘要未提供机制解释或关键证据，无法说明作者如何将现象与机制联系起来。\n为什么重要：摘要未说明具体科学意义或应用价值，无法判断该发现对过程理解、模型、预测或决策的影响。",
+      "summarySource": "openalex-abstract",
+      "summaryGeneratedAt": "2026-12-03T21:38:48Z",
+      "summaryPromptVersion": 3
     },
     {
       "id": "d78d6fa4624297f2",
@@ -1183,5 +1195,24 @@
   "backfillStats": {
     "status": "complete",
     "errors": []
+  },
+  "summaryPipeline": {
+    "lastGeneratedAt": "2026-12-03T21:38:48Z",
+    "lastCheckpointAt": "2026-12-03T21:38:48Z",
+    "generatedThisRun": 3,
+    "failedThisRun": 0,
+    "processedThisRun": 3,
+    "totalCandidatesThisRun": 3,
+    "sourceCounts": {
+      "crossref-abstract": 2,
+      "openalex-abstract": 1
+    },
+    "mode": "question-led-four-point-guide-non-thinking",
+    "promptVersion": 3,
+    "maxAttemptsPerPaper": 10,
+    "failurePolicy": "continue-through-batch",
+    "thinkingMode": "disabled",
+    "checkpointEvery": 5,
+    "status": "complete"
   }
 }
