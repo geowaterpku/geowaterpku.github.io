@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-01T20:58:16.942822+00:00",
+  "updated": "2026-12-03T02:08:53.800230+00:00",
   "period": "90d",
-  "total": 131,
+  "total": 127,
   "countries": [
     {
       "country": "United States",
-      "visits": 85
+      "visits": 79
     },
     {
       "country": "China",
-      "visits": 13
+      "visits": 14
     },
     {
       "country": "Hong Kong",
@@ -53,6 +53,10 @@
     },
     {
       "country": "France",
+      "visits": 1
+    },
+    {
+      "country": "Spain",
       "visits": 1
     }
   ]
