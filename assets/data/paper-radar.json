@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-02T17:39:25Z",
+  "generatedAt": "2026-12-03T21:38:37Z",
   "timezone": "Asia/Shanghai",
-  "targetDate": "2026-12-02",
+  "targetDate": "2026-12-03",
   "windowDays": 30,
   "keywords": [
     "river modeling",
@@ -16,16 +16,6 @@
     "description": "Curated geoscience, hydrology, climate and Earth-observation journals, plus Nature, Science and PNAS."
   },
   "crawlHistory": {
-    "2026-11-03": {
-      "status": "success",
-      "source": "google-scholar+crossref",
-      "crawledAt": "2026-11-03T16:35:43Z",
-      "paperCount": 5,
-      "scannedScholarResults": 108,
-      "scannedCrossrefResults": 569,
-      "errors": [],
-      "supplementErrors": []
-    },
     "2026-11-04": {
       "status": "success",
       "source": "google-scholar+crossref",
@@ -315,9 +305,61 @@
       "scannedCrossrefResults": 549,
       "errors": [],
       "supplementErrors": []
+    },
+    "2026-12-03": {
+      "status": "success",
+      "source": "google-scholar+crossref",
+      "crawledAt": "2026-12-03T21:38:37Z",
+      "paperCount": 3,
+      "scannedScholarResults": 110,
+      "scannedCrossrefResults": 606,
+      "errors": [],
+      "supplementErrors": []
     }
   },
   "papers": [
+    {
+      "id": "91794af309b19f3a",
+      "title": "Flooded Rivers, Drying Wetlands, Vanishing Tributaries: An Apparent Hydrological Paradox in the East Ganga Plains",
+      "journal": "Environmental Research Letters",
+      "authors": "Manudeo Singh, S K Tandon",
+      "link": "https://doi.org/10.1088/1748-9326/aec6b6",
+      "doi": "10.1088/1748-9326/aec6b6",
+      "publicationDate": "2026-12-03",
+      "datePrecision": "day",
+      "dateSource": "crossref:published-online",
+      "matchedKeywords": [
+        "global hydrology"
+      ]
+    },
+    {
+      "id": "398e959c02db6e29",
+      "title": "Cave deposits reveal an unprecedented July 2021 Henan flood in a 7,200-y context",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "authors": "Liangcheng Tan, Xiang Mi, Jianghu Lan, Ashish Sinha",
+      "link": "https://doi.org/10.1073/pnas.2633835123",
+      "doi": "10.1073/pnas.2633835123",
+      "publicationDate": "2026-12-03",
+      "datePrecision": "day",
+      "dateSource": "crossref:published-online",
+      "matchedKeywords": [
+        "floods"
+      ]
+    },
+    {
+      "id": "1899f54571f9b349",
+      "title": "Anthropogenic Tarim Oases expansion beyond hydroclimate constraints enabled prosperity of the Silk Roads",
+      "journal": "Nature Communications",
+      "authors": "Aijun Sun, Menghan Qiu, Hui Zhao, Bing Liu, Wensheng Zhang, Yuxin Zhang, Zhilin Shi, Peilun Liu, Yongxiu Lu, Shengqian Chen, Xingpeng Wang, Jianbao Liu, Guanghui Dong, Fahu Chen",
+      "link": "https://doi.org/10.1038/s41467-026-80011-y",
+      "doi": "10.1038/s41467-026-80011-y",
+      "publicationDate": "2026-12-03",
+      "datePrecision": "day",
+      "dateSource": "crossref:published-online",
+      "matchedKeywords": [
+        "hydroclimate"
+      ]
+    },
     {
       "id": "d78d6fa4624297f2",
       "title": "Supercharged flood hazard potential fueled by compounding trends in climate and irrigation",
@@ -1130,125 +1172,16 @@
       "summarySource": "crossref-abstract",
       "summaryGeneratedAt": "2026-11-04T16:34:28Z",
       "summaryPromptVersion": 3
-    },
-    {
-      "id": "4c32e44587fc084d",
-      "title": "Transferable machine learning prediction of urban pluvial flood water depth using multi-resolution digital elevation models",
-      "journal": "Natural Hazards",
-      "authors": "Babak Razdar, Ilenia Manco, Pasquale Schiano, Alfredo Reder, Paola Mercogliano",
-      "link": "https://doi.org/10.1007/s11069-026-08456-4",
-      "doi": "10.1007/s11069-026-08456-4",
-      "publicationDate": "2026-11-03",
-      "datePrecision": "day",
-      "dateSource": "crossref:published-online",
-      "matchedKeywords": [
-        "flood-human interaction",
-        "floods"
-      ],
-      "summaryZh": "新在哪里：把随机森林预测城市内涝水深的重心从水文水动力过程转到地形本身，证明用中等分辨率DEM也能做出可用预测，并首次同时检验分辨率退化和跨城市迁移。\n有意思的现象：米兰训练的模型直接搬到科隆仍稳定，平均绝对误差低于0.30米，超58%网格落在参考水深±0.25米内；误差集中在水力条件复杂处，而非全域。\n怎么解释：作者用置信度分层诊断把误差与地形复杂度关联，认为相对地形结构而非绝对高程主导内涝格局；这是统计关联与分层验证，摘要未证明因果机制。\n为什么重要：意味着数据稀缺城市可用5米级DEM做内涝筛查和气候适应规划，不必依赖高分辨率LiDAR或实测水文资料，但复杂水力区仍需谨慎。",
-      "summarySource": "openalex-abstract",
-      "summaryGeneratedAt": "2026-11-03T16:35:49Z",
-      "summaryPromptVersion": 3
-    },
-    {
-      "id": "25c57f9115a31423",
-      "title": "Risk communication and public flood preparedness: an integrated model based on the theory of planned behavior",
-      "journal": "Natural Hazards",
-      "authors": "Linli Tao, Chao Liu, Sheng Zhang",
-      "link": "https://doi.org/10.1007/s11069-026-08491-1",
-      "doi": "10.1007/s11069-026-08491-1",
-      "publicationDate": "2026-11-03",
-      "datePrecision": "day",
-      "dateSource": "crossref:published-online",
-      "matchedKeywords": [
-        "floods"
-      ],
-      "summaryZh": "新在哪里：摘要未明确说明相对既有工作的创新点，仅提示将风险沟通与计划行为理论整合建模，解释公众防洪准备行为。\n有意思的现象：摘要未给出具体结果或反常现象，无法判断是否存在阈值、反转或群体差异等值得记住的发现。\n怎么解释：摘要未提供机制解释或关键证据，尚不清楚风险沟通通过哪些中介环节影响防洪准备意愿与行为。\n为什么重要：若模型成立，可帮助识别沟通干预作用于准备行为的关键环节，但摘要未给出可支持政策或应用价值的具体结论。",
-      "summarySource": "publisher-description",
-      "summaryGeneratedAt": "2026-11-03T16:35:54Z",
-      "summaryPromptVersion": 3
-    },
-    {
-      "id": "06c3b8436491a3c4",
-      "title": "Probabilistic building-scale assessment of structural flood risk and expected annual damage in Dhaka, Bangladesh",
-      "journal": "Natural Hazards",
-      "authors": "Sayem Mahmood Sagar",
-      "link": "https://doi.org/10.1007/s11069-026-08498-8",
-      "doi": "10.1007/s11069-026-08498-8",
-      "publicationDate": "2026-11-03",
-      "datePrecision": "day",
-      "dateSource": "crossref:published-online",
-      "matchedKeywords": [
-        "floods"
-      ],
-      "summaryZh": "新在哪里：把洪水风险评估从城市或行政区尺度推进到单体建筑尺度，在达卡这类数据稀缺特大城市做出概率化、可开放复现的资产级风险与期望年损失估算。\n有意思的现象：风险并非均匀分布，而是随建筑位置与结构属性在街区内部明显分化；摘要未给出具体数值或反常阈值，核心看点是这种建筑间差异在概率框架下被显式量化。\n怎么解释：作者用全开源流程把洪水危险性、建筑暴露与易损性耦合起来，以概率方式传播不确定性；这属于风险建模框架的构建与估算，摘要未说明对各风险因子贡献做了因果识别。\n为什么重要：为数据稀缺城市的资产级防洪管理提供了可复制的评估路径，使决策者能按建筑而非笼统城区定位高风险对象并估算期望年损失，从而支持优先级排序与减灾投入。",
-      "summarySource": "publisher-description",
-      "summaryGeneratedAt": "2026-11-03T16:36:00Z",
-      "summaryPromptVersion": 3
-    },
-    {
-      "id": "1b453fa61de2211a",
-      "title": "Multi-scale dynamics and mesoscale drivers of the catastrophic September 2022 Marche (central Italy) flood",
-      "journal": "Natural Hazards and Earth System Sciences",
-      "authors": "Matteo Berton, Elenio Avolio, Mario Marcello Miglietta",
-      "link": "https://doi.org/10.5194/nhess-26-5541-2026",
-      "doi": "10.5194/nhess-26-5541-2026",
-      "publicationDate": "2026-11-03",
-      "datePrecision": "day",
-      "dateSource": "crossref:published-online",
-      "matchedKeywords": [
-        "floods"
-      ],
-      "summaryZh": "新在哪里：用高分辨率WRF模拟拆解2022年9月马尔凯洪水的多尺度动力过程，把中尺度地形强迫、低层辐合线与高空急流联系起来，并揭示结果对初边界条件的强敏感性。\n有意思的现象：模拟低估峰值雨量（160–180毫米对观测超400毫米）、滞后1–2小时且漏掉末段，却仍能抓住雨带位置、走向和准静止演变；换用ECMWF驱动后，大尺度高空强迫几乎相同，降雨却明显偏移。\n怎么解释：作者认为低层湿空气与亚平宁地形相互作用形成持续低层辐合线，对流单体沿山触发并准静止成带；逆温层先抑制不稳定，湿空气在低层到达并侵蚀抑制后才释放不稳定，重力波可能维持垂直运动。ECMWF驱动因低层气压梯度偏弱、水汽输送和不稳定偏小，且湿空气到达偏早，与高空强迫错位，使降雨偏离观测区。\n为什么重要：说明这类极端降水的位置和量级高度依赖低层动力与高空强迫的时序配合，仅看大尺度环流不足以判断落区；也提示用不同分析场驱动高分辨率模式时，需重点检验低层水汽输送与不稳定释放的同步性。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-11-03T16:36:05Z",
-      "summaryPromptVersion": 3
-    },
-    {
-      "id": "fd000cd09facfa3d",
-      "title": "Increase of tropical cyclone-induced coastal flooding due to historical sea level rise",
-      "journal": "Environmental Research Letters",
-      "authors": "Matthias Mengel, Inga Sauer, Christian Otto, Simon Treu, Lisa Novak, Katja Frieler",
-      "link": "https://doi.org/10.1088/1748-9326/ae962b",
-      "doi": "10.1088/1748-9326/ae962b",
-      "publicationDate": "2026-11-03",
-      "datePrecision": "day",
-      "dateSource": "crossref:published-online",
-      "matchedKeywords": [
-        "floods"
-      ],
-      "summaryZh": "新在哪里：首次在全球尺度上量化历史海平面上升对热带气旋风暴潮淹没范围的影响，用有无长期海平面趋势的对照模拟分离出海平面上升的单独贡献。\n有意思的现象：1950–1954年海平面上升使气旋风暴潮影响面积相对增加约5%，到2021–2025年升至约18%；北美大西洋岸和东南亚海岸的相对增幅最大。\n怎么解释：作者用开源浅水方程求解器模拟1950–2025年所有登陆气旋，通过对比计入观测海平面变化与去除长期趋势的两组模拟，将淹没差异归因于历史海平面上升；这是对照模拟的归因分析，未涉及机制推导。\n为什么重要：表明海平面上升已在今天显著放大热带气旋的沿岸淹没范围，且淹没面积随海平面上升呈超线性增长，为沿海洪水风险评估和气候影响归因提供了全球数据集。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-11-03T16:36:09Z",
-      "summaryPromptVersion": 3
     }
   ],
   "backfillVersion": 2,
-  "backfillCompletedAt": "2026-12-02T17:39:25Z",
+  "backfillCompletedAt": "2026-12-03T21:38:37Z",
   "backfillRange": {
-    "from": "2026-11-03",
-    "to": "2026-12-02"
+    "from": "2026-11-04",
+    "to": "2026-12-03"
   },
   "backfillStats": {
     "status": "complete",
     "errors": []
-  },
-  "summaryPipeline": {
-    "lastGeneratedAt": "2026-12-02T17:39:34Z",
-    "lastCheckpointAt": "2026-12-02T17:39:34Z",
-    "generatedThisRun": 2,
-    "failedThisRun": 0,
-    "processedThisRun": 2,
-    "totalCandidatesThisRun": 2,
-    "sourceCounts": {
-      "crossref-abstract": 2
-    },
-    "mode": "question-led-four-point-guide-non-thinking",
-    "promptVersion": 3,
-    "maxAttemptsPerPaper": 10,
-    "failurePolicy": "continue-through-batch",
-    "thinkingMode": "disabled",
-    "checkpointEvery": 5,
-    "status": "complete"
   }
 }
