@@ -1,7 +1,7 @@
 {
   "profileUrl": "https://scholar.google.com/citations?user=jCA3MkfZkRoC&hl=en",
   "authorId": "jCA3MkfZkRoC",
-  "citations": 5947,
+  "citations": 5958,
   "hIndex": 37,
   "i10Index": 59,
   "history": [
@@ -19,7 +19,7 @@
     },
     {
       "year": 2021,
-      "citations": 406
+      "citations": 407
     },
     {
       "year": 2022,
@@ -35,13 +35,13 @@
     },
     {
       "year": 2025,
-      "citations": 1329
+      "citations": 1330
     },
     {
       "year": 2026,
-      "citations": 1496
+      "citations": 1505
     }
   ],
-  "updatedAt": "2026-12-03T07:36:38Z",
+  "updatedAt": "2026-12-04T06:51:12Z",
   "source": "serpapi"
 }
