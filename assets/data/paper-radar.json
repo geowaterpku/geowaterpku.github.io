@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-03T21:38:37Z",
+  "generatedAt": "2026-12-04T17:25:26Z",
   "timezone": "Asia/Shanghai",
-  "targetDate": "2026-12-03",
+  "targetDate": "2026-12-04",
   "windowDays": 30,
   "keywords": [
     "river modeling",
@@ -16,16 +16,6 @@
     "description": "Curated geoscience, hydrology, climate and Earth-observation journals, plus Nature, Science and PNAS."
   },
   "crawlHistory": {
-    "2026-11-04": {
-      "status": "success",
-      "source": "google-scholar+crossref",
-      "crawledAt": "2026-11-04T16:34:21Z",
-      "paperCount": 1,
-      "scannedScholarResults": 109,
-      "scannedCrossrefResults": 419,
-      "errors": [],
-      "supplementErrors": []
-    },
     "2026-11-05": {
       "status": "success",
       "source": "google-scholar+crossref",
@@ -313,6 +303,16 @@
       "paperCount": 3,
       "scannedScholarResults": 110,
       "scannedCrossrefResults": 606,
+      "errors": [],
+      "supplementErrors": []
+    },
+    "2026-12-04": {
+      "status": "success",
+      "source": "google-scholar+crossref",
+      "crawledAt": "2026-12-04T17:25:26Z",
+      "paperCount": 0,
+      "scannedScholarResults": 110,
+      "scannedCrossrefResults": 466,
       "errors": [],
       "supplementErrors": []
     }
@@ -1166,53 +1166,16 @@
       "summarySource": "crossref-abstract",
       "summaryGeneratedAt": "2026-11-05T16:51:12Z",
       "summaryPromptVersion": 3
-    },
-    {
-      "id": "c3c0a6f5b0260359",
-      "title": "Unreported mass movement cascades and future Glacial Lake Outburst Flood (GLOF) hazard in Jammu and Kashmir, Western Himalaya",
-      "journal": "Natural Hazards and Earth System Sciences",
-      "authors": "Ashim Sattar, Shashi Kant Rai, Abhinav Alangadan, Adam Emmer, Sunil Dhar, Umesh Haritashya, M. Farooq Azam",
-      "link": "https://doi.org/10.5194/nhess-26-5587-2026",
-      "doi": "10.5194/nhess-26-5587-2026",
-      "publicationDate": "2026-11-04",
-      "datePrecision": "day",
-      "dateSource": "crossref:published-online",
-      "matchedKeywords": [
-        "floods"
-      ],
-      "summaryZh": "新在哪里：首次系统揭示Warwan子流域近二十年多起未被报道的雪崩与冰湖溃决事件，并把冰川退缩、湖泊分叉与灾害链联系起来。\n有意思的现象：2020年9月雪崩触发冰湖完全排空并形成泥石流，而2005年类似雪崩因未触及当时尚在形成的湖而终止，同一冰川复合体命运迥异。\n怎么解释：作者用径流路径制图与地貌分析建立联系，显示冰川退缩后融水在沉积物后蓄积、湖泊一分为二，2020年雪崩撞击导致溃决，但属事件关联推断而非机制证明。\n为什么重要：识别出Lake-B当前条件下具溃决风险，下游Youdu、Qaderna聚落及桥梁道路在淹没范围内，且高泥沙供给放大泥石流级联风险，支持近源预警布设。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-11-04T16:34:28Z",
-      "summaryPromptVersion": 3
     }
   ],
   "backfillVersion": 2,
-  "backfillCompletedAt": "2026-12-03T21:38:37Z",
+  "backfillCompletedAt": "2026-12-04T17:25:26Z",
   "backfillRange": {
-    "from": "2026-11-04",
-    "to": "2026-12-03"
+    "from": "2026-11-05",
+    "to": "2026-12-04"
   },
   "backfillStats": {
     "status": "complete",
     "errors": []
-  },
-  "summaryPipeline": {
-    "lastGeneratedAt": "2026-12-03T21:38:48Z",
-    "lastCheckpointAt": "2026-12-03T21:38:48Z",
-    "generatedThisRun": 3,
-    "failedThisRun": 0,
-    "processedThisRun": 3,
-    "totalCandidatesThisRun": 3,
-    "sourceCounts": {
-      "crossref-abstract": 2,
-      "openalex-abstract": 1
-    },
-    "mode": "question-led-four-point-guide-non-thinking",
-    "promptVersion": 3,
-    "maxAttemptsPerPaper": 10,
-    "failurePolicy": "continue-through-batch",
-    "thinkingMode": "disabled",
-    "checkpointEvery": 5,
-    "status": "complete"
   }
 }
