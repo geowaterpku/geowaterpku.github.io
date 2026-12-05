@@ -330,7 +330,11 @@
       "dateSource": "crossref:published-online",
       "matchedKeywords": [
         "floods"
-      ]
+      ],
+      "summaryZh": "新在哪里：首次在真实场地用过程模型量化珊瑚礁与红树林“双屏障”的联合防洪效果，指出二者是协同而非简单叠加。\n有意思的现象：两者共存时比单靠珊瑚礁再多减淹4.4%和2.4%面积；海平面上升使礁顶水深加大后，红树林及协同作用的保护份额反而上升。\n怎么解释：用两个对比场地的过程模型，跨风暴与海平面情景模拟，将水位与淹没面积变化归因于礁消浪、红树林削减残余波与增水的联合作用；属模型归因，非观测因果证明。\n为什么重要：为礁-红树林共存海岸的多生境保护与修复提供定量依据，并提示海平面上升下红树林的防洪价值会相对上升，影响风险评估与保护优先级。",
+      "summarySource": "crossref-abstract",
+      "summaryGeneratedAt": "2026-12-05T17:30:30Z",
+      "summaryPromptVersion": 3
     },
     {
       "id": "719f45fb2f46921e",
@@ -344,7 +348,11 @@
       "dateSource": "crossref:published-online",
       "matchedKeywords": [
         "floods"
-      ]
+      ],
+      "summaryZh": "新在哪里：把系统思维与指数法结合，用335户问卷的74项指标构建六维脆弱性指数，并将Sentinel-1洪水频率图与家庭调查配对，实现多维洪水脆弱性的空间—环境联合评估。\n有意思的现象：脆弱性并非单一经济维度主导，而是物理、社会、经济、环境、制度与态度六维共同构成；洪水暴露则单独由遥感制图刻画，与多维脆弱性指数分开处理。\n怎么解释：作者用熵权、PCA和2000组Dirichlet权重检验指数对权重与分级的稳健性，并以BPBD记录的39个受灾村做外部验证，Sentinel-1新水体识别AUC为0.72，属相关性验证而非因果机制。\n为什么重要：为沿河农村家庭洪水风险评估提供了可复现的多维指标框架和遥感交叉验证思路，提示仅看暴露或单一经济指标会遗漏制度与态度等维度，可用于地方减灾优先级排序。",
+      "summarySource": "openalex-abstract",
+      "summaryGeneratedAt": "2026-12-05T17:30:34Z",
+      "summaryPromptVersion": 3
     },
     {
       "id": "91794af309b19f3a",
@@ -1133,5 +1141,24 @@
   "backfillStats": {
     "status": "complete",
     "errors": []
+  },
+  "summaryPipeline": {
+    "lastGeneratedAt": "2026-12-05T17:30:34Z",
+    "lastCheckpointAt": "2026-12-05T17:30:34Z",
+    "generatedThisRun": 2,
+    "failedThisRun": 0,
+    "processedThisRun": 2,
+    "totalCandidatesThisRun": 2,
+    "sourceCounts": {
+      "crossref-abstract": 1,
+      "openalex-abstract": 1
+    },
+    "mode": "question-led-four-point-guide-non-thinking",
+    "promptVersion": 3,
+    "maxAttemptsPerPaper": 10,
+    "failurePolicy": "continue-through-batch",
+    "thinkingMode": "disabled",
+    "checkpointEvery": 5,
+    "status": "complete"
   }
 }
