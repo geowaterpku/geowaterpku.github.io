@@ -68,7 +68,9 @@ jobs:
               property=f"properties/{property_id}",
               dimensions=[Dimension(name="country")],
               metrics=[Metric(name="screenPageViews")],
-              date_ranges=[DateRange(start_date="90daysAgo", end_date="today")],
+              # The Data API has no "all time" keyword, so query from a date
+              # before this website began collecting GA4 data.
+              date_ranges=[DateRange(start_date="2026-01-01", end_date="today")],
               dimension_filter=FilterExpression(
                   filter=Filter(
                       field_name="pagePath",
@@ -94,7 +96,7 @@ jobs:
           countries.sort(key=lambda item: item["visits"], reverse=True)
           payload = {
               "updated": datetime.now(timezone.utc).isoformat(),
-              "period": "90d",
+              "period": "all_time",
               "total": total,
               "countries": countries,
           }

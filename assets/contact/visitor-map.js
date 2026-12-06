@@ -318,7 +318,7 @@
       status.style.display = 'none';
     } else {
       status.style.display = 'grid';
-      status.textContent = 'No Contact page geography data is available for the last 90 days yet.';
+      status.textContent = 'No Contact page geography data is available yet.';
     }
   }
 
