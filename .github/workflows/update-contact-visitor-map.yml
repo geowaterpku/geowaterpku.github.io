@@ -2,6 +2,10 @@ name: Update Contact Visitor Map
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/update-contact-visitor-map.yml'
   schedule:
     - cron: '15 3 * * *'
 
