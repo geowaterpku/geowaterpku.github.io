@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-05T11:52:31.495368+00:00",
-  "period": "90d",
-  "total": 125,
+  "updated": "2026-12-06T05:33:32.039957+00:00",
+  "period": "all_time",
+  "total": 234,
   "countries": [
     {
       "country": "United States",
-      "visits": 76
+      "visits": 146
     },
     {
       "country": "China",
-      "visits": 14
+      "visits": 49
     },
     {
       "country": "Hong Kong",
@@ -17,15 +17,15 @@
     },
     {
       "country": "Singapore",
-      "visits": 5
+      "visits": 6
     },
     {
       "country": "Germany",
-      "visits": 4
+      "visits": 5
     },
     {
       "country": "Pakistan",
-      "visits": 4
+      "visits": 5
     },
     {
       "country": "Saudi Arabia",
@@ -36,11 +36,11 @@
       "visits": 3
     },
     {
-      "country": "Canada",
-      "visits": 2
+      "country": "Japan",
+      "visits": 3
     },
     {
-      "country": "Japan",
+      "country": "Canada",
       "visits": 2
     },
     {
