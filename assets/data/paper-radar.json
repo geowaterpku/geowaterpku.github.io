@@ -330,7 +330,11 @@
       "dateSource": "crossref:published-online",
       "matchedKeywords": [
         "floods"
-      ]
+      ],
+      "summaryZh": "新在哪里：把洪水按量级拆开归因，发现小洪水与大洪水的驱动因子系统不同，并将流域蓄水能力作为调节这种差异的关键条件。\n有意思的现象：大洪水增幅普遍大于小洪水，在显著增加的洪水趋势中80%来自大洪水；小洪水变化多随前期湿润状况，大洪水多随事件降雨。\n怎么解释：用洪水弹性结合事件降雨峰值与前期湿润度趋势做归因；高蓄水流域两者均受前期湿润度驱动，低蓄水流域小洪水仍由湿润度驱动、大洪水则由降雨主导，因降雨作用超过湿润度。\n为什么重要：仅凭气候驱动无法解释洪水变化，洪水预测须同时考虑事件量级与流域蓄水能力，否则可能误判小洪水风险或高估降雨对大洪水的作用。",
+      "summarySource": "crossref-abstract",
+      "summaryGeneratedAt": "2026-12-07T16:09:46Z",
+      "summaryPromptVersion": 3
     },
     {
       "id": "f0500b0f569d4c00",
@@ -1119,5 +1123,23 @@
   "backfillStats": {
     "status": "complete",
     "errors": []
+  },
+  "summaryPipeline": {
+    "lastGeneratedAt": "2026-12-07T16:09:46Z",
+    "lastCheckpointAt": "2026-12-07T16:09:46Z",
+    "generatedThisRun": 1,
+    "failedThisRun": 0,
+    "processedThisRun": 1,
+    "totalCandidatesThisRun": 1,
+    "sourceCounts": {
+      "crossref-abstract": 1
+    },
+    "mode": "question-led-four-point-guide-non-thinking",
+    "promptVersion": 3,
+    "maxAttemptsPerPaper": 10,
+    "failurePolicy": "continue-through-batch",
+    "thinkingMode": "disabled",
+    "checkpointEvery": 5,
+    "status": "complete"
   }
 }
