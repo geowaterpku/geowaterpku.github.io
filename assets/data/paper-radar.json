@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-06T17:28:02Z",
+  "generatedAt": "2026-12-07T16:09:41Z",
   "timezone": "Asia/Shanghai",
-  "targetDate": "2026-12-06",
+  "targetDate": "2026-12-07",
   "windowDays": 30,
   "keywords": [
     "river modeling",
@@ -16,16 +16,6 @@
     "description": "Curated geoscience, hydrology, climate and Earth-observation journals, plus Nature, Science and PNAS."
   },
   "crawlHistory": {
-    "2026-11-07": {
-      "status": "success",
-      "source": "google-scholar+crossref",
-      "crawledAt": "2026-11-08T01:33:36Z",
-      "paperCount": 1,
-      "scannedScholarResults": 109,
-      "scannedCrossrefResults": 151,
-      "errors": [],
-      "supplementErrors": []
-    },
     "2026-11-08": {
       "status": "success",
       "source": "google-scholar+crossref",
@@ -315,9 +305,33 @@
       "scannedCrossrefResults": 85,
       "errors": [],
       "supplementErrors": []
+    },
+    "2026-12-07": {
+      "status": "success",
+      "source": "google-scholar+crossref",
+      "crawledAt": "2026-12-07T16:09:41Z",
+      "paperCount": 1,
+      "scannedScholarResults": 110,
+      "scannedCrossrefResults": 379,
+      "errors": [],
+      "supplementErrors": []
     }
   },
   "papers": [
+    {
+      "id": "61dbf08fd65f0a4a",
+      "title": "Attribution of changes in small and large floods across Brazil",
+      "journal": "Hydrology and Earth System Sciences",
+      "authors": "Gabriel Anzolin, Vinícius B. P. Chagas, Pedro L. B. Chaffe",
+      "link": "https://doi.org/10.5194/hess-30-7587-2026",
+      "doi": "10.5194/hess-30-7587-2026",
+      "publicationDate": "2026-12-07",
+      "datePrecision": "day",
+      "dateSource": "crossref:published-online",
+      "matchedKeywords": [
+        "floods"
+      ]
+    },
     {
       "id": "f0500b0f569d4c00",
       "title": "Synergistic coastal flood protection by coral reefs and mangroves",
@@ -1094,31 +1108,13 @@
       "summarySource": "crossref-abstract",
       "summaryGeneratedAt": "2026-11-09T16:41:34Z",
       "summaryPromptVersion": 3
-    },
-    {
-      "id": "d712cc9ec391dbf2",
-      "title": "The November 2023 extreme storm in the Black Sea: metocean drivers, wave modelling, and coastal flooding impacts in the Sochi region",
-      "journal": "Natural Hazards",
-      "authors": "Stanislav A. Myslenkov, Svetlana V. Badina, Kseniya P. Myslenkova, Stanislav A. Ogorodov",
-      "link": "https://doi.org/10.1007/s11069-026-08502-1",
-      "doi": "10.1007/s11069-026-08502-1",
-      "publicationDate": "2026-11-07",
-      "datePrecision": "day",
-      "dateSource": "crossref:published-online",
-      "matchedKeywords": [
-        "floods"
-      ],
-      "summaryZh": "新在哪里：摘要未明确说明相对既有工作的创新点，仅指出聚焦2023年11月黑海极端风暴的海洋气象驱动、波浪模拟与索契海岸淹没影响。\n有意思的现象：这场风暴在黑海沿岸造成“前所未有的破坏”，说明其致灾强度或影响范围超出以往同类事件，值得关注极端风暴下的海岸响应。\n怎么解释：摘要主要报告现象，未给出明确的机制解释；从标题看作者会分析海洋气象驱动因子并用波浪模型关联海岸淹没，但摘要未提供具体证据或因果论证。\n为什么重要：把极端风暴的气象海洋条件、波浪模拟与具体海岸淹没后果串起来，有助于理解黑海沿岸极端洪水的形成情境，并为该区域风暴洪水风险评估提供参考。",
-      "summarySource": "publisher-description",
-      "summaryGeneratedAt": "2026-11-08T01:33:43Z",
-      "summaryPromptVersion": 3
     }
   ],
   "backfillVersion": 2,
-  "backfillCompletedAt": "2026-12-06T17:28:02Z",
+  "backfillCompletedAt": "2026-12-07T16:09:41Z",
   "backfillRange": {
-    "from": "2026-11-07",
-    "to": "2026-12-06"
+    "from": "2026-11-08",
+    "to": "2026-12-07"
   },
   "backfillStats": {
     "status": "complete",
