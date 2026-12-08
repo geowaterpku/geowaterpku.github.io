@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-07T16:09:41Z",
+  "generatedAt": "2026-12-08T18:52:21Z",
   "timezone": "Asia/Shanghai",
-  "targetDate": "2026-12-07",
+  "targetDate": "2026-12-08",
   "windowDays": 30,
   "keywords": [
     "river modeling",
@@ -16,16 +16,6 @@
     "description": "Curated geoscience, hydrology, climate and Earth-observation journals, plus Nature, Science and PNAS."
   },
   "crawlHistory": {
-    "2026-11-08": {
-      "status": "success",
-      "source": "google-scholar+crossref",
-      "crawledAt": "2026-11-09T01:48:17Z",
-      "paperCount": 0,
-      "scannedScholarResults": 109,
-      "scannedCrossrefResults": 61,
-      "errors": [],
-      "supplementErrors": []
-    },
     "2026-11-09": {
       "status": "success",
       "source": "google-scholar+crossref",
@@ -315,9 +305,33 @@
       "scannedCrossrefResults": 379,
       "errors": [],
       "supplementErrors": []
+    },
+    "2026-12-08": {
+      "status": "success",
+      "source": "google-scholar+crossref",
+      "crawledAt": "2026-12-08T18:52:21Z",
+      "paperCount": 1,
+      "scannedScholarResults": 110,
+      "scannedCrossrefResults": 466,
+      "errors": [],
+      "supplementErrors": []
     }
   },
   "papers": [
+    {
+      "id": "35d208c0864cfee8",
+      "title": "A Semi-Automated Remote Sensing-Based Classification Method for Riparian Zones: A Case Study of the Yangtze River",
+      "journal": "Remote Sensing",
+      "authors": "Chiyi Yang, Yue Yao, Xuankai Teng, Qian Shen",
+      "link": "https://doi.org/10.3390/rs18244246",
+      "doi": "10.3390/rs18244246",
+      "publicationDate": "2026-12-08",
+      "datePrecision": "day",
+      "dateSource": "crossref:published-online",
+      "matchedKeywords": [
+        "river remote sensing"
+      ]
+    },
     {
       "id": "61dbf08fd65f0a4a",
       "title": "Attribution of changes in small and large floods across Brazil",
@@ -1115,31 +1129,13 @@
     }
   ],
   "backfillVersion": 2,
-  "backfillCompletedAt": "2026-12-07T16:09:41Z",
+  "backfillCompletedAt": "2026-12-08T18:52:21Z",
   "backfillRange": {
-    "from": "2026-11-08",
-    "to": "2026-12-07"
+    "from": "2026-11-09",
+    "to": "2026-12-08"
   },
   "backfillStats": {
     "status": "complete",
     "errors": []
-  },
-  "summaryPipeline": {
-    "lastGeneratedAt": "2026-12-07T16:09:46Z",
-    "lastCheckpointAt": "2026-12-07T16:09:46Z",
-    "generatedThisRun": 1,
-    "failedThisRun": 0,
-    "processedThisRun": 1,
-    "totalCandidatesThisRun": 1,
-    "sourceCounts": {
-      "crossref-abstract": 1
-    },
-    "mode": "question-led-four-point-guide-non-thinking",
-    "promptVersion": 3,
-    "maxAttemptsPerPaper": 10,
-    "failurePolicy": "continue-through-batch",
-    "thinkingMode": "disabled",
-    "checkpointEvery": 5,
-    "status": "complete"
   }
 }
