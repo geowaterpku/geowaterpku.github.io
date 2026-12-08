@@ -330,7 +330,11 @@
       "dateSource": "crossref:published-online",
       "matchedKeywords": [
         "river remote sensing"
-      ]
+      ],
+      "summaryZh": "新在哪里：提出可快速复制到整条大河的半自动分类框架，用最小河面范围定内界、地貌与HAND定外界，把河岸带按自然/人工逐年分类，并给出2003–2022年长江干流连续序列。\n有意思的现象：自然河岸带比例并非单调下降，从2003年84.49%降至2016年79.97%后又回升到2022年81.99%；上游总体高于中下游，且独立样本校正后2022年全河估计仅73.54%。\n怎么解释：作者用留一城市交叉验证选阈值、以300个Sentinel-2判读样本做独立精度评估（总体精度0.82），并给出误差调整估计；这些主要支撑分类可靠性，摘要未给出比例先降后升的明确机制解释。\n为什么重要：它把大河河岸带自然/人工状态变成可年度追踪、可跨河段比较的监测量，并提示仅看单年或未校正样本会高估自然比例，为河岸带退化评估和长期监测提供基线。",
+      "summarySource": "crossref-abstract",
+      "summaryGeneratedAt": "2026-12-08T18:52:27Z",
+      "summaryPromptVersion": 3
     },
     {
       "id": "61dbf08fd65f0a4a",
@@ -1137,5 +1141,23 @@
   "backfillStats": {
     "status": "complete",
     "errors": []
+  },
+  "summaryPipeline": {
+    "lastGeneratedAt": "2026-12-08T18:52:27Z",
+    "lastCheckpointAt": "2026-12-08T18:52:27Z",
+    "generatedThisRun": 1,
+    "failedThisRun": 0,
+    "processedThisRun": 1,
+    "totalCandidatesThisRun": 1,
+    "sourceCounts": {
+      "crossref-abstract": 1
+    },
+    "mode": "question-led-four-point-guide-non-thinking",
+    "promptVersion": 3,
+    "maxAttemptsPerPaper": 10,
+    "failurePolicy": "continue-through-batch",
+    "thinkingMode": "disabled",
+    "checkpointEvery": 5,
+    "status": "complete"
   }
 }
