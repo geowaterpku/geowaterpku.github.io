@@ -330,7 +330,11 @@
       "dateSource": "crossref:published-online",
       "matchedKeywords": [
         "floods"
-      ]
+      ],
+      "summaryZh": "新在哪里：把洪水风险评估从一次性静态排序改成随灾害阶段动态更新：每个指标同时带报告值和不确定区间，活跃指标与权重随阶段变化，并用阶段严重度指数和优先层级刻画从影响转向恢复。\n有意思的现象：信德省三个阶段都排第一；旁遮普在影响和救援阶段第二，而俾路支斯坦在恢复阶段从第四升到第二，静态模型只能给出后一种顺序；影响阶段旁遮普、开伯尔-普什图省和俾路支斯坦在±10%报告容差内无法区分，应视为同一优先层级。\n怎么解释：作者用带权距离构造阶段严重度指数，用不确定带划分优先层级，并以阶段侧重聚合追踪影响向恢复的转移；摘要未给出机制解释，只报告了排序结果及对容差、归一化规则和替代排序方法的稳健性检验。\n为什么重要：说明只用一张静态损失排名做洪水决策会漏掉阶段间优先级反转，尤其会低估恢复阶段牲畜和受灾人口损失高的地区；分阶段、带报告不确定性的排序更贴合逐阶段响应的决策需求。",
+      "summarySource": "crossref-abstract",
+      "summaryGeneratedAt": "2026-12-09T18:22:10Z",
+      "summaryPromptVersion": 3
     },
     {
       "id": "d8ab201babd877a3",
@@ -344,7 +348,11 @@
       "dateSource": "crossref:published-online",
       "matchedKeywords": [
         "floods"
-      ]
+      ],
+      "summaryZh": "研究什么：考察科伦坡洪水风险区家庭遭受的多维洪灾损失如何影响其灾后恢复所需时间。\n为什么值得关注：恢复时间是灾后恢复能力的直接体现，区分损失维度有助于识别哪些损失更拖慢家庭重建。",
+      "summarySource": "title-only",
+      "summaryGeneratedAt": "2026-12-09T18:22:14Z",
+      "summaryPromptVersion": 3
     },
     {
       "id": "e680143212dce5cf",
@@ -358,7 +366,11 @@
       "dateSource": "crossref:published-online",
       "matchedKeywords": [
         "floods"
-      ]
+      ],
+      "summaryZh": "新在哪里：把高分辨率非平稳暴露投影与人口、经济、敏感受体、环境四维风险耦合，在地方尺度给出可业务化、符合欧盟洪水指令的评估框架。\n有意思的现象：到2100年绝对影响显著升级；10年一遇情景下总经济损失近翻倍至逾4.24亿欧元，暴露人口增42%；而Cabo de Gata-Níjar等保护区因严格环保抑制城市扩张，风险剖面为零。\n怎么解释：作者将影响升级归因于海平面上升与海岸侵蚀驱动的暴露增加，并用深度-损失曲线和2025年更新单价估算经济损失；保护区零风险则归因于环保政策限制城市蔓延，属情景归因而非因果证明。\n为什么重要：表明地方风险评估需同时纳入气候非平稳性与多类受体，且环保约束能实质性改变风险格局，为海岸规划与欧盟洪水风险管理目标对接提供可操作工具。",
+      "summarySource": "crossref-abstract",
+      "summaryGeneratedAt": "2026-12-09T18:22:17Z",
+      "summaryPromptVersion": 3
     },
     {
       "id": "8d52e6eb26e8420d",
@@ -372,7 +384,11 @@
       "dateSource": "crossref:published-online",
       "matchedKeywords": [
         "floods"
-      ]
+      ],
+      "summaryZh": "新在哪里：把雷达降雨驱动与编码器—解码器LSTM结合，在澳大利亚Hunter Valley三种不同洪水类型地点做短临预报，并跨2021年3月与2025年5月两场事件验证，强调跨洪水情势的可迁移性。\n有意思的现象：90分钟预见期水位误差很小（RMSE约0.09米），但延长到12小时误差明显增大（RMSE约0.45米）；即便如此，集合预报在3–12小时仍多数优于零技能基准，且洪峰量级误差在两种预见期都低于0.3米。\n怎么解释：摘要主要报告预报与观测吻合及误差随预见期增长的现象，未给出明确的机制解释；与零技能基准的对比仅说明预报技巧，不构成因果机制证据。\n为什么重要：表明雷达降雨驱动的深度学习可在小型或快响应流域提供业务可用的短临洪水预报，尤其能提前指示预警阈值超限和洪峰水位，为早期预警与应急响应提供参考。",
+      "summarySource": "crossref-abstract",
+      "summaryGeneratedAt": "2026-12-09T18:22:21Z",
+      "summaryPromptVersion": 3
     },
     {
       "id": "35d208c0864cfee8",
@@ -1179,5 +1195,24 @@
   "backfillStats": {
     "status": "complete",
     "errors": []
+  },
+  "summaryPipeline": {
+    "lastGeneratedAt": "2026-12-09T18:22:21Z",
+    "lastCheckpointAt": "2026-12-09T18:22:21Z",
+    "generatedThisRun": 4,
+    "failedThisRun": 0,
+    "processedThisRun": 4,
+    "totalCandidatesThisRun": 4,
+    "sourceCounts": {
+      "crossref-abstract": 3,
+      "title-only": 1
+    },
+    "mode": "question-led-four-point-guide-non-thinking",
+    "promptVersion": 3,
+    "maxAttemptsPerPaper": 10,
+    "failurePolicy": "continue-through-batch",
+    "thinkingMode": "disabled",
+    "checkpointEvery": 5,
+    "status": "complete"
   }
 }
