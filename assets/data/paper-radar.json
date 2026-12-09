@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T18:52:21Z",
+  "generatedAt": "2026-12-09T18:22:03Z",
   "timezone": "Asia/Shanghai",
-  "targetDate": "2026-12-08",
+  "targetDate": "2026-12-09",
   "windowDays": 30,
   "keywords": [
     "river modeling",
@@ -16,16 +16,6 @@
     "description": "Curated geoscience, hydrology, climate and Earth-observation journals, plus Nature, Science and PNAS."
   },
   "crawlHistory": {
-    "2026-11-09": {
-      "status": "success",
-      "source": "google-scholar+crossref",
-      "crawledAt": "2026-11-09T16:41:28Z",
-      "paperCount": 1,
-      "scannedScholarResults": 109,
-      "scannedCrossrefResults": 543,
-      "errors": [],
-      "supplementErrors": []
-    },
     "2026-11-10": {
       "status": "success",
       "source": "google-scholar+crossref",
@@ -315,9 +305,75 @@
       "scannedCrossrefResults": 466,
       "errors": [],
       "supplementErrors": []
+    },
+    "2026-12-09": {
+      "status": "success",
+      "source": "google-scholar+crossref",
+      "crawledAt": "2026-12-09T18:22:03Z",
+      "paperCount": 4,
+      "scannedScholarResults": 110,
+      "scannedCrossrefResults": 490,
+      "errors": [],
+      "supplementErrors": []
     }
   },
   "papers": [
+    {
+      "id": "36b213573a65ed3a",
+      "title": "Time-varying flood disaster risk analysis using dynamic cubic fuzzy soft sets: a case study of Pakistan 2022",
+      "journal": "Natural Hazards",
+      "authors": "Fatima Razaq, Muhammad Saeed, Muhammad Haris Saeed, Muhammad Salman Habib, Mehran Ullah",
+      "link": "https://doi.org/10.1007/s11069-026-08550-7",
+      "doi": "10.1007/s11069-026-08550-7",
+      "publicationDate": "2026-12-09",
+      "datePrecision": "day",
+      "dateSource": "crossref:published-online",
+      "matchedKeywords": [
+        "floods"
+      ]
+    },
+    {
+      "id": "d8ab201babd877a3",
+      "title": "The impact of multidimensional flood damage on household recovery time: a study in the flood risk zones of Colombo, Sri Lanka",
+      "journal": "Natural Hazards",
+      "authors": "Mutu Tantrige Osada Vishvajith Peiris, Nelum Bopitiyegedara, Nilantha Randeniya",
+      "link": "https://doi.org/10.1007/s11069-026-08525-8",
+      "doi": "10.1007/s11069-026-08525-8",
+      "publicationDate": "2026-12-09",
+      "datePrecision": "day",
+      "dateSource": "crossref:published-online",
+      "matchedKeywords": [
+        "floods"
+      ]
+    },
+    {
+      "id": "e680143212dce5cf",
+      "title": "Multi-dimensional coastal flood risk assessment in the eastern Mediterranean coast of Andalusia (Spain) throughout the 21st century",
+      "journal": "Natural Hazards",
+      "authors": "Marcus Santana, Pedro Otiñar, Manuel Cobos, Asunción Baquerizo",
+      "link": "https://doi.org/10.1007/s11069-026-08516-9",
+      "doi": "10.1007/s11069-026-08516-9",
+      "publicationDate": "2026-12-09",
+      "datePrecision": "day",
+      "dateSource": "crossref:published-online",
+      "matchedKeywords": [
+        "floods"
+      ]
+    },
+    {
+      "id": "8d52e6eb26e8420d",
+      "title": "Flood nowcasting based on deep learning and radar rainfall estimates: A reliable and efficient framework for diverse flood regimes",
+      "journal": "Natural Hazards and Earth System Sciences",
+      "authors": "Jiawei Hou, Wendy Sharples, Jayaram Pudashine, Mandi Thran, Carlos Velasco-Forero, Paul Fox-Hughes, Elisabetta Carrara, Holger R. Maier",
+      "link": "https://doi.org/10.5194/nhess-26-6393-2026",
+      "doi": "10.5194/nhess-26-6393-2026",
+      "publicationDate": "2026-12-09",
+      "datePrecision": "day",
+      "dateSource": "crossref:published-online",
+      "matchedKeywords": [
+        "floods"
+      ]
+    },
     {
       "id": "35d208c0864cfee8",
       "title": "A Semi-Automated Remote Sensing-Based Classification Method for Riparian Zones: A Case Study of the Yangtze River",
@@ -1112,52 +1168,16 @@
       "summarySource": "crossref-abstract",
       "summaryGeneratedAt": "2026-11-10T16:37:22Z",
       "summaryPromptVersion": 3
-    },
-    {
-      "id": "2bf835eafbaaa883",
-      "title": "Development and validation of a Lake Michigan compound flood model",
-      "journal": "Natural Hazards",
-      "authors": "Benjamin Nelson-Schmitz, Jeremy Bricker, Michael Notaro, Adam Bechle, Yi Hong, Mike Shriberg, Derek van Berkel, Muqianqian Li, Lauren Mullenbach, Taeho Kim",
-      "link": "https://doi.org/10.1007/s11069-026-08504-z",
-      "doi": "10.1007/s11069-026-08504-z",
-      "publicationDate": "2026-11-09",
-      "datePrecision": "day",
-      "dateSource": "crossref:published-online",
-      "matchedKeywords": [
-        "floods"
-      ],
-      "summaryZh": "新在哪里：把密歇根湖复合洪水（强降雨与高湖位同时发生）的耦合水动力—波浪模型真正做了出来，并用专家标注的实地照片和公众参与GIS反馈来验证，补上了大湖区复合洪水模拟与验证的空白。\n有意思的现象：模型针对密歇根湖高水位期的一组历史复合洪水事件做模拟，但摘要未报告具体的模拟偏差、淹没范围或事件间差异等结果。\n怎么解释：作者未给出机制解释，重点在模型构建与验证方法；验证依赖当地专家提供的地理定位洪水照片和PPGIS反馈，对模拟淹没做定性与定量比对，属于性能评估而非因果机制证明。\n为什么重要：在缺乏洪水实测数据的地区，示范了一条用本地专家影像和公众参与GIS验证洪水模型的可行路径，可迁移到其他数据稀缺区域，直接服务于脆弱社区与基础设施的洪水风险规划和评估。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-11-09T16:41:34Z",
-      "summaryPromptVersion": 3
     }
   ],
   "backfillVersion": 2,
-  "backfillCompletedAt": "2026-12-08T18:52:21Z",
+  "backfillCompletedAt": "2026-12-09T18:22:03Z",
   "backfillRange": {
-    "from": "2026-11-09",
-    "to": "2026-12-08"
+    "from": "2026-11-10",
+    "to": "2026-12-09"
   },
   "backfillStats": {
     "status": "complete",
     "errors": []
-  },
-  "summaryPipeline": {
-    "lastGeneratedAt": "2026-12-08T18:52:27Z",
-    "lastCheckpointAt": "2026-12-08T18:52:27Z",
-    "generatedThisRun": 1,
-    "failedThisRun": 0,
-    "processedThisRun": 1,
-    "totalCandidatesThisRun": 1,
-    "sourceCounts": {
-      "crossref-abstract": 1
-    },
-    "mode": "question-led-four-point-guide-non-thinking",
-    "promptVersion": 3,
-    "maxAttemptsPerPaper": 10,
-    "failurePolicy": "continue-through-batch",
-    "thinkingMode": "disabled",
-    "checkpointEvery": 5,
-    "status": "complete"
   }
 }
