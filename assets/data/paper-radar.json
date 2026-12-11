@@ -330,7 +330,11 @@
       "dateSource": "crossref:published-online",
       "matchedKeywords": [
         "floods"
-      ]
+      ],
+      "summaryZh": "新在哪里：把洪水范围遥感监测、水位与降雨时间序列同物理与统计模型结合，做成可业务运行的国家尺度季节性淹没预报，并用2025年9月洪峰的实际观测检验了提前约2.5个月的预报。\n有意思的现象：2025年7月以6月初值为初值预报9月淹没面积较5月扩大约四倍，最终实测比集合平均低约10%，但落在置信区间内并接近分布中心，灾情与2024年异常洪水几乎相当。\n怎么解释：摘要将大范围淹没归因于尼罗河Sudd湿地每年4/5月最小、9/10月最大的扩张与消退，并以2025年预报与实测的偏差在集合离散度内作为预报可信度的证据；未给出更具体的动力机制解释。\n为什么重要：表明国家尺度季节淹没预报可为人道主义行动提供有效提前预警，2025年事件影响135万人、37.6万人流离失所，与2024年1.4百万、37.9万人的灾情接近，说明该预报能支撑粮食不安全情景与洪水响应协调。",
+      "summarySource": "crossref-abstract",
+      "summaryGeneratedAt": "2026-12-11T18:20:15Z",
+      "summaryPromptVersion": 3
     },
     {
       "id": "bba6500ee2f04a97",
@@ -344,7 +348,11 @@
       "dateSource": "crossref:published-online",
       "matchedKeywords": [
         "hydroclimate"
-      ]
+      ],
+      "summaryZh": "新在哪里：把晚中新世亚洲“东湿西干”格局的形成拆成两阶段，指出CO₂下降与地形抬升并非同时起作用，而是先后主导。\n有意思的现象：约14–10 Ma CO₂下降让东亚和中亚普遍变干；约10–6 Ma地形抬升反而增强东亚季风降水、同时加剧中亚干旱，使干湿对比更强。\n怎么解释：作者用代用资料与气候模拟对比，并以代用资料约束青藏高原北部抬升来改善模型与资料吻合，从而支持两阶段异步驱动的解释，属模拟与资料一致性证据而非因果证明。\n为什么重要：说明亚洲干湿格局不能归因于单一强迫，评估CO₂与地形各自贡献需分时段考虑，也提示用高原抬升约束检验古气候模拟的必要性。",
+      "summarySource": "crossref-abstract",
+      "summaryGeneratedAt": "2026-12-11T18:20:18Z",
+      "summaryPromptVersion": 3
     },
     {
       "id": "fb8991bec39f7f6f",
@@ -1151,5 +1159,23 @@
   "backfillStats": {
     "status": "complete",
     "errors": []
+  },
+  "summaryPipeline": {
+    "lastGeneratedAt": "2026-12-11T18:20:18Z",
+    "lastCheckpointAt": "2026-12-11T18:20:18Z",
+    "generatedThisRun": 2,
+    "failedThisRun": 0,
+    "processedThisRun": 2,
+    "totalCandidatesThisRun": 2,
+    "sourceCounts": {
+      "crossref-abstract": 2
+    },
+    "mode": "question-led-four-point-guide-non-thinking",
+    "promptVersion": 3,
+    "maxAttemptsPerPaper": 10,
+    "failurePolicy": "continue-through-batch",
+    "thinkingMode": "disabled",
+    "checkpointEvery": 5,
+    "status": "complete"
   }
 }
