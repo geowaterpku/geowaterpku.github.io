@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-10T16:56:56Z",
+  "generatedAt": "2026-12-11T18:20:11Z",
   "timezone": "Asia/Shanghai",
-  "targetDate": "2026-12-10",
+  "targetDate": "2026-12-11",
   "windowDays": 30,
   "keywords": [
     "river modeling",
@@ -16,16 +16,6 @@
     "description": "Curated geoscience, hydrology, climate and Earth-observation journals, plus Nature, Science and PNAS."
   },
   "crawlHistory": {
-    "2026-11-11": {
-      "status": "success",
-      "source": "google-scholar+crossref",
-      "crawledAt": "2026-11-11T16:36:56Z",
-      "paperCount": 2,
-      "scannedScholarResults": 109,
-      "scannedCrossrefResults": 451,
-      "errors": [],
-      "supplementErrors": []
-    },
     "2026-11-12": {
       "status": "success",
       "source": "google-scholar+crossref",
@@ -315,9 +305,47 @@
       "scannedCrossrefResults": 411,
       "errors": [],
       "supplementErrors": []
+    },
+    "2026-12-11": {
+      "status": "success",
+      "source": "google-scholar+crossref",
+      "crawledAt": "2026-12-11T18:20:11Z",
+      "paperCount": 2,
+      "scannedScholarResults": 110,
+      "scannedCrossrefResults": 585,
+      "errors": [],
+      "supplementErrors": []
     }
   },
   "papers": [
+    {
+      "id": "4c53bdb0008d1207",
+      "title": "Monitoring and Forecasting the Extent of Seasonal Flooding in South Sudan",
+      "journal": "Remote Sensing",
+      "authors": "James Verdin, Kimberly Slinski, Md Shahriar Pervez, Laura Harrison, Chris Shitote, Amy McNally, Michael Budde, Karyn Tabor",
+      "link": "https://doi.org/10.3390/rs18244287",
+      "doi": "10.3390/rs18244287",
+      "publicationDate": "2026-12-11",
+      "datePrecision": "day",
+      "dateSource": "crossref:published-online",
+      "matchedKeywords": [
+        "floods"
+      ]
+    },
+    {
+      "id": "bba6500ee2f04a97",
+      "title": "Late Miocene Asian Hydroclimatic Transition Dominantly Driven by Asynchronous Forcing From Atmospheric CO 2 and Topography",
+      "journal": "Geophysical Research Letters",
+      "authors": "Tiantian Shen, Ran Zhang, Junsheng Nie",
+      "link": "https://doi.org/10.1029/2026gl125814",
+      "doi": "10.1029/2026gl125814",
+      "publicationDate": "2026-12-11",
+      "datePrecision": "day",
+      "dateSource": "crossref:published-online",
+      "matchedKeywords": [
+        "hydroclimate"
+      ]
+    },
     {
       "id": "fb8991bec39f7f6f",
       "title": "Projection and uncertainty quantification of global hydrological drought from a non-stationary perspective",
@@ -1112,70 +1140,16 @@
       "summarySource": "crossref-abstract",
       "summaryGeneratedAt": "2026-11-12T17:06:05Z",
       "summaryPromptVersion": 3
-    },
-    {
-      "id": "4729c8c80d63ff0c",
-      "title": "Correction to “Bridging Geomythology and Geospatial Analysis for Flood Risk Assessment in Tamil Nadu”",
-      "journal": "Journal of Flood Risk Management",
-      "authors": "",
-      "link": "https://doi.org/10.1111/jfr3.70281",
-      "doi": "10.1111/jfr3.70281",
-      "publicationDate": "2026-11-11",
-      "datePrecision": "day",
-      "dateSource": "crossref:published-online",
-      "matchedKeywords": [
-        "floods"
-      ],
-      "summaryZh": "研究什么：这篇更正针对一项结合地质传说与空间分析、评估印度泰米尔纳德邦洪水风险的研究。\n为什么值得关注：它提示该地区洪水风险研究尝试把地方传说与地理空间证据结合，但更正内容仅凭标题无法判断。",
-      "summarySource": "title-only",
-      "summaryGeneratedAt": "2026-11-11T16:37:01Z",
-      "summaryPromptVersion": 3
-    },
-    {
-      "id": "22b31c110687ca52",
-      "title": "A hybrid physics–ML framework for integrating groundwater dynamics into land surface modeling: a ParFlow-based demonstration in headwater watersheds of the Pearl River Basin, China",
-      "journal": "Geoscientific Model Development",
-      "authors": "Chen Yang, Hui Huang, Zeyu Tang, Yongjiu Dai, Xiaobin Chang",
-      "link": "https://doi.org/10.5194/gmd-19-10719-2026",
-      "doi": "10.5194/gmd-19-10719-2026",
-      "publicationDate": "2026-11-11",
-      "datePrecision": "day",
-      "dateSource": "crossref:published-online",
-      "matchedKeywords": [
-        "river modeling"
-      ],
-      "summaryZh": "新在哪里：用深度学习代理替换ParFlow的三维地下水求解器、保留原耦合接口，让陆面模型能以低得多的算力纳入三维地下水动态，并用自由排水下界作为误差控制基准。\n有意思的现象：混合系统提速18.24倍，仍与物理参考高度一致——8040小时内水位埋深误差中位数在0.5米以内，潜热通量KGE达0.959。\n怎么解释：作者以耦合CoLM/ParFlow为物理参考做对比验证，把偏差低于自由排水下界（及可选用户阈值）视为可接受；这是性能一致性检验，摘要未给出代理误差来源的机制解释。\n为什么重要：为把三维地下水反馈纳入地球系统模拟提供了可行路径，并可按应用定制精度门槛；但代理仅适用于本研究区，换区域需重新训练或微调。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-11-11T16:37:05Z",
-      "summaryPromptVersion": 3
     }
   ],
   "backfillVersion": 2,
-  "backfillCompletedAt": "2026-12-10T16:56:56Z",
+  "backfillCompletedAt": "2026-12-11T18:20:11Z",
   "backfillRange": {
-    "from": "2026-11-11",
-    "to": "2026-12-10"
+    "from": "2026-11-12",
+    "to": "2026-12-11"
   },
   "backfillStats": {
     "status": "complete",
     "errors": []
-  },
-  "summaryPipeline": {
-    "lastGeneratedAt": "2026-12-10T16:57:01Z",
-    "lastCheckpointAt": "2026-12-10T16:57:01Z",
-    "generatedThisRun": 1,
-    "failedThisRun": 0,
-    "processedThisRun": 1,
-    "totalCandidatesThisRun": 1,
-    "sourceCounts": {
-      "crossref-abstract": 1
-    },
-    "mode": "question-led-four-point-guide-non-thinking",
-    "promptVersion": 3,
-    "maxAttemptsPerPaper": 10,
-    "failurePolicy": "continue-through-batch",
-    "thinkingMode": "disabled",
-    "checkpointEvery": 5,
-    "status": "complete"
   }
 }
