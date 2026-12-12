@@ -330,7 +330,11 @@
       "dateSource": "crossref:published-online",
       "matchedKeywords": [
         "floods"
-      ]
+      ],
+      "summaryZh": "新在哪里：过去把短时强对流雨当成城市内涝主因、把层状雨当配角，这研究用雷达估测降雨和雨型分类做水文实验，系统量化了层状雨及其与对流雨协同对洪水的贡献。\n有意思的现象：层状雨并不只是“背景雨”，它使洪峰增3%–74%、径流增7%–74%，还把峰现时间提前0–1小时；层状雨与对流雨的协同效应可占总径流24.63%、洪峰66.4%。\n怎么解释：作者把层状雨的作用拆成两部分：自身产流，以及与对流雨叠加产生的协同增洪；并发现层状雨在总雨量和最大1小时雨强中的占比越高，协同效应对洪峰的贡献越大，但这是相关关系，摘要未证明因果机制。\n为什么重要：这提示城市洪水预报和风险评估不能只盯对流雨强度，还要看降雨类型构成和层状雨占比，否则可能低估洪峰、径流总量和峰现时间。",
+      "summarySource": "crossref-abstract",
+      "summaryGeneratedAt": "2026-12-12T17:00:47Z",
+      "summaryPromptVersion": 3
     },
     {
       "id": "4c53bdb0008d1207",
@@ -1155,5 +1159,23 @@
   "backfillStats": {
     "status": "complete",
     "errors": []
+  },
+  "summaryPipeline": {
+    "lastGeneratedAt": "2026-12-12T17:00:47Z",
+    "lastCheckpointAt": "2026-12-12T17:00:47Z",
+    "generatedThisRun": 1,
+    "failedThisRun": 0,
+    "processedThisRun": 1,
+    "totalCandidatesThisRun": 1,
+    "sourceCounts": {
+      "crossref-abstract": 1
+    },
+    "mode": "question-led-four-point-guide-non-thinking",
+    "promptVersion": 3,
+    "maxAttemptsPerPaper": 10,
+    "failurePolicy": "continue-through-batch",
+    "thinkingMode": "disabled",
+    "checkpointEvery": 5,
+    "status": "complete"
   }
 }
