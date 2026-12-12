@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-11T18:20:11Z",
+  "generatedAt": "2026-12-12T17:00:42Z",
   "timezone": "Asia/Shanghai",
-  "targetDate": "2026-12-11",
+  "targetDate": "2026-12-12",
   "windowDays": 30,
   "keywords": [
     "river modeling",
@@ -16,16 +16,6 @@
     "description": "Curated geoscience, hydrology, climate and Earth-observation journals, plus Nature, Science and PNAS."
   },
   "crawlHistory": {
-    "2026-11-12": {
-      "status": "success",
-      "source": "google-scholar+crossref",
-      "crawledAt": "2026-11-12T17:05:59Z",
-      "paperCount": 1,
-      "scannedScholarResults": 109,
-      "scannedCrossrefResults": 487,
-      "errors": [],
-      "supplementErrors": []
-    },
     "2026-11-13": {
       "status": "success",
       "source": "google-scholar+crossref",
@@ -315,9 +305,33 @@
       "scannedCrossrefResults": 585,
       "errors": [],
       "supplementErrors": []
+    },
+    "2026-12-12": {
+      "status": "success",
+      "source": "google-scholar+crossref",
+      "crawledAt": "2026-12-12T17:00:42Z",
+      "paperCount": 1,
+      "scannedScholarResults": 110,
+      "scannedCrossrefResults": 151,
+      "errors": [],
+      "supplementErrors": []
     }
   },
   "papers": [
+    {
+      "id": "8bec916a0919e8d3",
+      "title": "Investigating the Contribution of Stratiform and Convective Rainfall to Urban Flooding Through Radar Observations",
+      "journal": "Journal of Geophysical Research: Atmospheres",
+      "authors": "Jinyu Xu, Xuejian Cao, Youcun Qi, Donghuan Li, Muqi Xiong, Zhanfeng Zhao",
+      "link": "https://doi.org/10.1029/2026jd047258",
+      "doi": "10.1029/2026jd047258",
+      "publicationDate": "2026-12-12",
+      "datePrecision": "day",
+      "dateSource": "crossref:published-online",
+      "matchedKeywords": [
+        "floods"
+      ]
+    },
     {
       "id": "4c53bdb0008d1207",
       "title": "Monitoring and Forecasting the Extent of Seasonal Flooding in South Sudan",
@@ -1130,52 +1144,16 @@
       "summarySource": "crossref-abstract",
       "summaryGeneratedAt": "2026-11-16T16:09:55Z",
       "summaryPromptVersion": 3
-    },
-    {
-      "id": "cae5a3815d1b15ea",
-      "title": "Monthly Multi-Source Remote Sensing Reveals Seasonal Pulses, Bundle Transitions, and Differentiated Management of Ecosystem Services in the Yongding River Basin",
-      "journal": "Remote Sensing",
-      "authors": "Mengdong Huang, Xin Chi, Yiping Geng, Weihua Zhao, Zhuoran Sun, Zechen Song, Ganqing Yang, Xiuhong Li",
-      "link": "https://doi.org/10.3390/rs18223899",
-      "doi": "10.3390/rs18223899",
-      "publicationDate": "2026-11-12",
-      "datePrecision": "day",
-      "dateSource": "crossref:published-online",
-      "matchedKeywords": [
-        "river remote sensing"
-      ],
-      "summaryZh": "新在哪里：把生态系统服务从年尺度细化到月尺度，用648个“子流域—月”组合追踪服务组合的逐月变化，揭示年均值会掩盖的季节脉冲与组合切换。\n有意思的现象：36.6%的月度服务组合标签与年均值标签不一致；高碳固定—保水—保土组合集中在7月，而防风固沙在4月达峰、偏于西部和西南部，子流域4几乎全年锁定防风固沙型。\n怎么解释：作者用季节关联网络和自组织映射刻画服务共现与组合历史，属统计关联与分类证据；夏季保水—防风固沙关联的置信区间跨零，说明该关联并不稳定，摘要未给出因果机制。\n为什么重要：说明按年评估会错判服务组合与时机，管理应区分夏季共同评估窗口与春季防风固沙重点，并对组合转换频繁的子流域单独监测。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-11-12T17:06:05Z",
-      "summaryPromptVersion": 3
     }
   ],
   "backfillVersion": 2,
-  "backfillCompletedAt": "2026-12-11T18:20:11Z",
+  "backfillCompletedAt": "2026-12-12T17:00:42Z",
   "backfillRange": {
-    "from": "2026-11-12",
-    "to": "2026-12-11"
+    "from": "2026-11-13",
+    "to": "2026-12-12"
   },
   "backfillStats": {
     "status": "complete",
     "errors": []
-  },
-  "summaryPipeline": {
-    "lastGeneratedAt": "2026-12-11T18:20:18Z",
-    "lastCheckpointAt": "2026-12-11T18:20:18Z",
-    "generatedThisRun": 2,
-    "failedThisRun": 0,
-    "processedThisRun": 2,
-    "totalCandidatesThisRun": 2,
-    "sourceCounts": {
-      "crossref-abstract": 2
-    },
-    "mode": "question-led-four-point-guide-non-thinking",
-    "promptVersion": 3,
-    "maxAttemptsPerPaper": 10,
-    "failurePolicy": "continue-through-batch",
-    "thinkingMode": "disabled",
-    "checkpointEvery": 5,
-    "status": "complete"
   }
 }
