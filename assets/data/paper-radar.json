@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-13T16:06:21Z",
+  "generatedAt": "2026-12-14T17:32:48Z",
   "timezone": "Asia/Shanghai",
-  "targetDate": "2026-12-13",
+  "targetDate": "2026-12-14",
   "windowDays": 30,
   "keywords": [
     "river modeling",
@@ -16,16 +16,6 @@
     "description": "Curated geoscience, hydrology, climate and Earth-observation journals, plus Nature, Science and PNAS."
   },
   "crawlHistory": {
-    "2026-11-14": {
-      "status": "success",
-      "source": "google-scholar+crossref",
-      "crawledAt": "2026-11-15T02:03:21Z",
-      "paperCount": 0,
-      "scannedScholarResults": 108,
-      "scannedCrossrefResults": 204,
-      "errors": [],
-      "supplementErrors": []
-    },
     "2026-11-15": {
       "status": "success",
       "source": "google-scholar+crossref",
@@ -313,6 +303,16 @@
       "paperCount": 0,
       "scannedScholarResults": 110,
       "scannedCrossrefResults": 112,
+      "errors": [],
+      "supplementErrors": []
+    },
+    "2026-12-14": {
+      "status": "success",
+      "source": "google-scholar+crossref",
+      "crawledAt": "2026-12-14T17:32:48Z",
+      "paperCount": 0,
+      "scannedScholarResults": 110,
+      "scannedCrossrefResults": 512,
       "errors": [],
       "supplementErrors": []
     }
@@ -1151,10 +1151,10 @@
     }
   ],
   "backfillVersion": 2,
-  "backfillCompletedAt": "2026-12-13T16:06:21Z",
+  "backfillCompletedAt": "2026-12-14T17:32:48Z",
   "backfillRange": {
-    "from": "2026-11-14",
-    "to": "2026-12-13"
+    "from": "2026-11-15",
+    "to": "2026-12-14"
   },
   "backfillStats": {
     "status": "complete",
