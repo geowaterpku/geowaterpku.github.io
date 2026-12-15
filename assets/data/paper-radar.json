@@ -330,7 +330,11 @@
       "dateSource": "crossref:published-online",
       "matchedKeywords": [
         "floods"
-      ]
+      ],
+      "summaryZh": "新在哪里：首次在约900平方公里整流域上，用纯水动力“降雨直接落网格”方案替代传统水文-水动力两级耦合链，且不依赖水文模型、重建入流过程或参数率定。\n有意思的现象：无水文模型、无率定、无重建入流，仅用5分钟降水强迫，就复现了2021年Ahr洪水特征，精度与依赖重建流量或两级耦合的既有研究相当甚至部分更优。\n怎么解释：作者以SERGHEI浅水求解器在2、5、10米分辨率直接受降水驱动，与实测事件对比评估；摘要报告的是模拟与观测吻合，未给出机制性因果解释。\n为什么重要：表明此类尺度与类型洪水可直接用流域尺度降雨-网格水动力模拟，且计算速度达实时的18至420倍，满足业务预警需求，挑战了必须耦合水文模型的长期假设。",
+      "summarySource": "crossref-abstract",
+      "summaryGeneratedAt": "2026-12-15T16:08:34Z",
+      "summaryPromptVersion": 3
     },
     {
       "id": "8bec916a0919e8d3",
@@ -1173,5 +1177,23 @@
   "backfillStats": {
     "status": "complete",
     "errors": []
+  },
+  "summaryPipeline": {
+    "lastGeneratedAt": "2026-12-15T16:08:34Z",
+    "lastCheckpointAt": "2026-12-15T16:08:34Z",
+    "generatedThisRun": 1,
+    "failedThisRun": 0,
+    "processedThisRun": 1,
+    "totalCandidatesThisRun": 1,
+    "sourceCounts": {
+      "crossref-abstract": 1
+    },
+    "mode": "question-led-four-point-guide-non-thinking",
+    "promptVersion": 3,
+    "maxAttemptsPerPaper": 10,
+    "failurePolicy": "continue-through-batch",
+    "thinkingMode": "disabled",
+    "checkpointEvery": 5,
+    "status": "complete"
   }
 }
