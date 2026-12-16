@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-15T16:08:30Z",
+  "generatedAt": "2026-12-16T17:30:58Z",
   "timezone": "Asia/Shanghai",
-  "targetDate": "2026-12-15",
+  "targetDate": "2026-12-16",
   "windowDays": 30,
   "keywords": [
     "river modeling",
@@ -16,16 +16,6 @@
     "description": "Curated geoscience, hydrology, climate and Earth-observation journals, plus Nature, Science and PNAS."
   },
   "crawlHistory": {
-    "2026-11-16": {
-      "status": "success",
-      "source": "google-scholar+crossref",
-      "crawledAt": "2026-11-16T16:09:44Z",
-      "paperCount": 2,
-      "scannedScholarResults": 108,
-      "scannedCrossrefResults": 441,
-      "errors": [],
-      "supplementErrors": []
-    },
     "2026-11-17": {
       "status": "success",
       "source": "google-scholar+crossref",
@@ -315,9 +305,61 @@
       "scannedCrossrefResults": 584,
       "errors": [],
       "supplementErrors": []
+    },
+    "2026-12-16": {
+      "status": "success",
+      "source": "google-scholar+crossref",
+      "crawledAt": "2026-12-16T17:30:58Z",
+      "paperCount": 3,
+      "scannedScholarResults": 108,
+      "scannedCrossrefResults": 604,
+      "errors": [],
+      "supplementErrors": []
     }
   },
   "papers": [
+    {
+      "id": "1f2e5051b4852055",
+      "title": "Review article: Exploring methods capturing vulnerability dynamics in the context of flood hazard research",
+      "journal": "Natural Hazards and Earth System Sciences",
+      "authors": "Julius Schlumberger, Tristian R. Stolte, Helena M. Garcia, Antonia Sebastian, Wiebke Jäger, Philip J. Ward, Marleen C. de Ruiter, Robert Šakić Trogrlić, Annegien Tijssen, Mariana Madruga de Brito",
+      "link": "https://doi.org/10.5194/nhess-26-6509-2026",
+      "doi": "10.5194/nhess-26-6509-2026",
+      "publicationDate": "2026-12-16",
+      "datePrecision": "day",
+      "dateSource": "crossref:published-online",
+      "matchedKeywords": [
+        "floods"
+      ]
+    },
+    {
+      "id": "9631b0654430058c",
+      "title": "INFLOW-AI v2.1: a machine learning framework for predicting out-of-sample extreme seasonal flood extents",
+      "journal": "Geoscientific Model Development",
+      "authors": "Jessica Rapson, Elisabeth Stephens, Ross I. Maidment, Rogerio Bonifacio",
+      "link": "https://doi.org/10.5194/gmd-19-11931-2026",
+      "doi": "10.5194/gmd-19-11931-2026",
+      "publicationDate": "2026-12-16",
+      "datePrecision": "day",
+      "dateSource": "crossref:published-online",
+      "matchedKeywords": [
+        "floods"
+      ]
+    },
+    {
+      "id": "88201a63f5501f53",
+      "title": "Compound drivers and spatial connectivity led to the devastating debris flood in the village of La Bérarde, June 2024, French Alps",
+      "journal": "Natural Hazards and Earth System Sciences",
+      "authors": "Simon Filhol, Clement Misset, Noélie Bontemps, Diego Cusicanqui, Emmanuel Paquet, Marie Dumont, Olivier Gagliardini, Pascal Lacroix, Simon Gascoin, Guillaume Thirel, Julien Brondex, Pascal Hagenmuller, Eric Larose, Philippe Schoeneich, Denis Roy, Emmanuel Thibert, Nicolas Eckert, Felix de Montety, Robin Mainieri, Alexandre Hauet, Frédéric Gottardi, Johan Berthet, Alexandre Baratier, Frédéric Liébault, Małgorzata Chmiel, Guillaume Piton, Guillaume Chambon, Guillaume James, Philippe Frey, Philip Deline, Laurent Astrade, Christian Vincent, Dominique Laigle, Alain Recking, Fatima Karbou, Adrien Mauss, Mylène Bonnefoy-Demongeot, Firmin Fontaine, Mickael Langlais, Etienne Berthier, Antoine Blanc",
+      "link": "https://doi.org/10.5194/nhess-26-6539-2026",
+      "doi": "10.5194/nhess-26-6539-2026",
+      "publicationDate": "2026-12-16",
+      "datePrecision": "day",
+      "dateSource": "crossref:published-online",
+      "matchedKeywords": [
+        "floods"
+      ]
+    },
     {
       "id": "a4b82bacd3d0ff2a",
       "title": "Do we still need a hydrological model for catchment-scale flash-flood simulation? A rain-on-grid answer for the 2021 Ahr flood event",
@@ -1130,70 +1172,16 @@
       "summarySource": "crossref-abstract",
       "summaryGeneratedAt": "2026-11-17T16:22:52Z",
       "summaryPromptVersion": 3
-    },
-    {
-      "id": "3bf861398a828d20",
-      "title": "Evidence for subglacial flooding in labyrinthine channels on Devon Island, Nunavut, Canada",
-      "journal": "The Cryosphere",
-      "authors": "Simona F. Ruso, Gordon R. Osinski, Anna Grau Galofre, Antero Kukko",
-      "link": "https://doi.org/10.5194/tc-20-6565-2026",
-      "doi": "10.5194/tc-20-6565-2026",
-      "publicationDate": "2026-11-16",
-      "datePrecision": "day",
-      "dateSource": "crossref:published-online",
-      "matchedKeywords": [
-        "floods"
-      ],
-      "summaryZh": "新在哪里：把加拿大德文岛“迷宫状”基岩槽谷与南极The Labyrinth类比，提出它们可能同样由冰下湖周期性排水的短暂强烈侵蚀塑造，而非冰缘融水成因。\n有意思的现象：槽谷内存在多级清晰侵蚀面和网状（anastomosing）河道，侵蚀面交界处呈陡坡折，形态类似洪水地貌中的裂点与悬谷，指示多期洪水且能量由低到高变化。\n怎么解释：作者以侵蚀面、网状河道和坡折的形态组合作为证据，推断洪水逐步下切并被先存河道捕获、坡折可能因溯源迁移形成；这属于形态学论证，未给出定年或沉积证据直接证明机制。\n为什么重要：若成立，说明冷底至多温底因纽特冰盖下也曾有活跃冰下排水，影响对其退缩动力学与德文岛冰下地貌演化的理解，并为识别其他冰盖下古冰下洪水提供形态判据。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-11-16T16:09:51Z",
-      "summaryPromptVersion": 3
-    },
-    {
-      "id": "2daabfd224dbebe2",
-      "title": "Co-production of knowledge for effective flood risk management",
-      "journal": "Natural Hazards and Earth System Sciences",
-      "authors": "Mariele Evers, Britta Höllermann, Sylvia Kruse, Charlotte Norman, Mawuli Lumor, Adrian Almoradie, Joshua Ntajal",
-      "link": "https://doi.org/10.5194/nhess-26-5853-2026",
-      "doi": "10.5194/nhess-26-5853-2026",
-      "publicationDate": "2026-11-16",
-      "datePrecision": "day",
-      "dateSource": "crossref:published-online",
-      "matchedKeywords": [
-        "floods"
-      ],
-      "summaryZh": "新在哪里：把跨学科共研（TD）框架专门落到洪水风险上，提出知识生产、社会学习、能力建设三类机制，并嵌入联合选题、建立信任与制度化三个中介环节。\n有意思的现象：加纳PARADeS项目的实证反思显示，有效洪水管理不能只靠技术专家或孤立科研成果，权力、治理、脆弱性和知识多样性必须被显式纳入协商过程。\n怎么解释：作者用TD概念分析项目经验，将影响生成机制与中介过程对应起来；这是概念框架与案例反思的结合，摘要未给出因果检验。\n为什么重要：提示洪水风险研究应转向协作、适应性强且情境敏感的过程设计，尤其南北合作中平等伙伴关系和本地情境决定知识能否被社会稳健地采纳。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-11-16T16:09:55Z",
-      "summaryPromptVersion": 3
     }
   ],
   "backfillVersion": 2,
-  "backfillCompletedAt": "2026-12-15T16:08:30Z",
+  "backfillCompletedAt": "2026-12-16T17:30:58Z",
   "backfillRange": {
-    "from": "2026-11-16",
-    "to": "2026-12-15"
+    "from": "2026-11-17",
+    "to": "2026-12-16"
   },
   "backfillStats": {
     "status": "complete",
     "errors": []
-  },
-  "summaryPipeline": {
-    "lastGeneratedAt": "2026-12-15T16:08:34Z",
-    "lastCheckpointAt": "2026-12-15T16:08:34Z",
-    "generatedThisRun": 1,
-    "failedThisRun": 0,
-    "processedThisRun": 1,
-    "totalCandidatesThisRun": 1,
-    "sourceCounts": {
-      "crossref-abstract": 1
-    },
-    "mode": "question-led-four-point-guide-non-thinking",
-    "promptVersion": 3,
-    "maxAttemptsPerPaper": 10,
-    "failurePolicy": "continue-through-batch",
-    "thinkingMode": "disabled",
-    "checkpointEvery": 5,
-    "status": "complete"
   }
 }
