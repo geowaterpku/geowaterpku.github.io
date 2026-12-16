@@ -330,7 +330,11 @@
       "dateSource": "crossref:published-online",
       "matchedKeywords": [
         "floods"
-      ]
+      ],
+      "summaryZh": "新在哪里：系统梳理73项研究，按指标、曲线、动态模拟、定性、统计五类方法，比较其捕捉洪水脆弱性动态的概念焦点、动态类型与数据来源，属方法学综述而非新实证。\n有意思的现象：曲线法竟能覆盖全部动态类型和事前、事中、事后焦点，但多依附定量影响模型；动态模拟能刻画复杂行为与系统过程，却受数据、算力和校准验证之困。\n怎么解释：摘要主要报告现象，未给出明确的机制解释；作者仅归纳各方法的适用性与局限，未建立因果联系。\n为什么重要：指出多数洪水风险评估仍把脆弱性当静态，并据此提出改进因果推断、跨学科借鉴与混合方法三项优先方向，可指导动态风险评估的方法选择。",
+      "summarySource": "crossref-abstract",
+      "summaryGeneratedAt": "2026-12-16T17:31:01Z",
+      "summaryPromptVersion": 3
     },
     {
       "id": "9631b0654430058c",
@@ -344,7 +348,11 @@
       "dateSource": "crossref:published-online",
       "matchedKeywords": [
         "floods"
-      ]
+      ],
+      "summaryZh": "新在哪里：把预测对象从原始淹没面积改为季节差分异常，缓解机器学习在超出训练范围的极端洪水上的外推困难，并在南苏丹苏德湿地验证。\n有意思的现象：这种变换让模型能预测超出训练观测范围的极端洪水，而常规直接预测原始面积的做法在此类事件上往往失效。\n怎么解释：摘要主要报告现象，未给出明确的机制解释；仅指出季节差分异常变换提升了外推稳健性，未说明其物理或统计机理。\n为什么重要：为数据稀缺、地表水—地下水—蒸散发耦合复杂的洪泛区提供可外推的极端洪水预报，已自2024年汛期业务化运行，提前两个月支撑人道救援决策。",
+      "summarySource": "crossref-abstract",
+      "summaryGeneratedAt": "2026-12-16T17:31:05Z",
+      "summaryPromptVersion": 3
     },
     {
       "id": "88201a63f5501f53",
@@ -358,7 +366,11 @@
       "dateSource": "crossref:published-online",
       "matchedKeywords": [
         "floods"
-      ]
+      ],
+      "summaryZh": "新在哪里：把一次中等量级降雨、融雪与冰湖排水叠加的复合事件，与冲积扇空间连通性联系起来，重新解释了为何影响远超单一驱动量级。\n有意思的现象：10年一遇降雨加20年一遇融雪并不算极端，却造成超20万立方米物质掩埋村庄；村庄恰位于与泥沙源直接连通的冲积扇上。\n怎么解释：作者用多学科证据重建事件时序与稀有性，指出冰湖排水可能触发Bonne Pierre扇泥沙输移，但无直接观测，属推断而非证实。\n为什么重要：提示阿尔卑斯再冰缘调整期，中低量级多过程组合可致灾，风险评估需纳入复合驱动与源—汇空间连通性，但此类事件仍难预报。",
+      "summarySource": "crossref-abstract",
+      "summaryGeneratedAt": "2026-12-16T17:31:08Z",
+      "summaryPromptVersion": 3
     },
     {
       "id": "a4b82bacd3d0ff2a",
@@ -1183,5 +1195,23 @@
   "backfillStats": {
     "status": "complete",
     "errors": []
+  },
+  "summaryPipeline": {
+    "lastGeneratedAt": "2026-12-16T17:31:08Z",
+    "lastCheckpointAt": "2026-12-16T17:31:08Z",
+    "generatedThisRun": 3,
+    "failedThisRun": 0,
+    "processedThisRun": 3,
+    "totalCandidatesThisRun": 3,
+    "sourceCounts": {
+      "crossref-abstract": 3
+    },
+    "mode": "question-led-four-point-guide-non-thinking",
+    "promptVersion": 3,
+    "maxAttemptsPerPaper": 10,
+    "failurePolicy": "continue-through-batch",
+    "thinkingMode": "disabled",
+    "checkpointEvery": 5,
+    "status": "complete"
   }
 }
