@@ -330,7 +330,11 @@
       "dateSource": "crossref:published-online",
       "matchedKeywords": [
         "floods"
-      ]
+      ],
+      "summaryZh": "新在哪里：提出“评级曲面”这一模型无关框架，把洪水淹没模拟集合转成任意关注点上两两致灾因子组合的复合淹没深度二维等值线，无需耦合水动力模型即可刻画交互。\n有意思的现象：简化地形模型与SFINCS在多数点位给出相近深度格局，但SFINCS能捕捉更细尺度的非线性；两类方法的预测包络通常覆盖实测高水位痕迹。\n怎么解释：作者以得州东南部为试验区，用c-HAND、GeoFlood、Fill-Spill-Merge与SFINCS生成合成淹没情景并在关注点采样，据此构建降水、径流与沿海水位对最大复合淹没深度的影响曲面；属模型间对比与观测包络检验，未给出因果机制。\n为什么重要：为高分辨率或大集合的复合洪水情景评估与风险沟通提供低成本工具，可在关注点尺度快速判断不同致灾因子组合的淹没深度，减少对昂贵耦合水动力模拟的依赖。",
+      "summarySource": "crossref-abstract",
+      "summaryGeneratedAt": "2026-12-18T01:38:37Z",
+      "summaryPromptVersion": 3
     },
     {
       "id": "1f2e5051b4852055",
@@ -1173,5 +1177,23 @@
   "backfillStats": {
     "status": "complete",
     "errors": []
+  },
+  "summaryPipeline": {
+    "lastGeneratedAt": "2026-12-18T01:38:37Z",
+    "lastCheckpointAt": "2026-12-18T01:38:37Z",
+    "generatedThisRun": 1,
+    "failedThisRun": 0,
+    "processedThisRun": 1,
+    "totalCandidatesThisRun": 1,
+    "sourceCounts": {
+      "crossref-abstract": 1
+    },
+    "mode": "question-led-four-point-guide-non-thinking",
+    "promptVersion": 3,
+    "maxAttemptsPerPaper": 10,
+    "failurePolicy": "continue-through-batch",
+    "thinkingMode": "disabled",
+    "checkpointEvery": 5,
+    "status": "complete"
   }
 }
