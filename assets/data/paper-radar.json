@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-16T17:30:58Z",
+  "generatedAt": "2026-12-18T01:38:32Z",
   "timezone": "Asia/Shanghai",
-  "targetDate": "2026-12-16",
+  "targetDate": "2026-12-17",
   "windowDays": 30,
   "keywords": [
     "river modeling",
@@ -16,16 +16,6 @@
     "description": "Curated geoscience, hydrology, climate and Earth-observation journals, plus Nature, Science and PNAS."
   },
   "crawlHistory": {
-    "2026-11-17": {
-      "status": "success",
-      "source": "google-scholar+crossref",
-      "crawledAt": "2026-11-17T16:22:43Z",
-      "paperCount": 2,
-      "scannedScholarResults": 108,
-      "scannedCrossrefResults": 565,
-      "errors": [],
-      "supplementErrors": []
-    },
     "2026-11-18": {
       "status": "success",
       "source": "google-scholar+crossref",
@@ -315,9 +305,33 @@
       "scannedCrossrefResults": 604,
       "errors": [],
       "supplementErrors": []
+    },
+    "2026-12-17": {
+      "status": "success",
+      "source": "google-scholar+crossref",
+      "crawledAt": "2026-12-18T01:38:32Z",
+      "paperCount": 1,
+      "scannedScholarResults": 110,
+      "scannedCrossrefResults": 677,
+      "errors": [],
+      "supplementErrors": []
     }
   },
   "papers": [
+    {
+      "id": "da3bd817e29a684d",
+      "title": "Rating surfaces for quantifying compound flooding at points of interest",
+      "journal": "Hydrology and Earth System Sciences",
+      "authors": "Mark Wang, Paola Passalacqua, Hamed Moftakhari, Bailley Hardage",
+      "link": "https://doi.org/10.5194/hess-30-7921-2026",
+      "doi": "10.5194/hess-30-7921-2026",
+      "publicationDate": "2026-12-17",
+      "datePrecision": "day",
+      "dateSource": "crossref:published-online",
+      "matchedKeywords": [
+        "floods"
+      ]
+    },
     {
       "id": "1f2e5051b4852055",
       "title": "Review article: Exploring methods capturing vulnerability dynamics in the context of flood hazard research",
@@ -1148,70 +1162,16 @@
       "summarySource": "crossref-abstract",
       "summaryGeneratedAt": "2026-11-18T17:32:57Z",
       "summaryPromptVersion": 3
-    },
-    {
-      "id": "e2883dc54c8708d5",
-      "title": "Quantifying the Imbalance of Water Budget and its Error Sources in Major Global Basins Based on Multi-source Hydrological Datasets and Observed Streamflow",
-      "journal": "Water Resources Management",
-      "authors": "Sihan Zhang, Xiangyi Ding, Zengliang Luo, Quanxi Shao, Ranjan Sarukkalige, Lunche Wang, Cuihong Pan, Xi Chen, Heqing Huang, Shaoqiang Wang, Huan Li",
-      "link": "https://doi.org/10.1007/s11269-026-04937-0",
-      "doi": "10.1007/s11269-026-04937-0",
-      "publicationDate": "2026-11-17",
-      "datePrecision": "day",
-      "dateSource": "crossref:published-online",
-      "matchedKeywords": [
-        "global hydrology"
-      ],
-      "summaryZh": "研究什么：用多源水文数据和实测径流，量化全球主要流域水量收支的不平衡程度并追溯其误差来源。\n为什么值得关注：水量收支闭合是水文评估可信度的基础，厘清不平衡及其误差来源有助于判断多源数据在各大流域的适用性。",
-      "summarySource": "title-only",
-      "summaryGeneratedAt": "2026-11-17T16:22:48Z",
-      "summaryPromptVersion": 3
-    },
-    {
-      "id": "3218c494bc1ae966",
-      "title": "Can Pre‐Computed Flood Libraries Efficiently Support Surface Water Flood Forecasting? A Case Study of Marseille, South‐Eastern France",
-      "journal": "Journal of Flood Risk Management",
-      "authors": "Akshay Kowlesser, Eric Gaume, Pierre Nicolle, Nabil Hocini, Frederic Pons, Julie Demargne, Pierre‐André Garambois, Pierre Javelle, Olivier Payrastre",
-      "link": "https://doi.org/10.1111/jfr3.70260",
-      "doi": "10.1111/jfr3.70260",
-      "publicationDate": "2026-11-17",
-      "datePrecision": "day",
-      "dateSource": "crossref:published-online",
-      "matchedKeywords": [
-        "floods"
-      ],
-      "summaryZh": "新在哪里：首次系统比较“雨型分类”与“单频三角雨型”两套预计算洪水情景库设计，证明前者更能保留降雨时间结构、支撑城市地表洪水实时预报。\n有意思的现象：雨型库整体更准，但单频库会高估短历时雨强，在小汇水区制造更多误报；而两套库与在线水动力模拟对2021年实际影响位置的解释力都有限，空间聚合后才改善。\n怎么解释：作者把单频库的误报归因于短历时考虑的重现期范围过窄，并用11个子汇水区、5场观测洪水及2021年建筑尺度影响数据做对照验证；影响位置解释力不足则指向二维水动力模型对精细尺度影响刻画的能力限制，属现象与模型诊断，未证明因果机制。\n为什么重要：预计算情景库可作为在线水动力计算的实用替代，但设计时必须保留降雨时间结构并覆盖足够短历时重现期；同时提醒仅靠二维水动力模拟定位影响仍有明显上限，需改进精细尺度影响建模。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-11-17T16:22:52Z",
-      "summaryPromptVersion": 3
     }
   ],
   "backfillVersion": 2,
-  "backfillCompletedAt": "2026-12-16T17:30:58Z",
+  "backfillCompletedAt": "2026-12-18T01:38:32Z",
   "backfillRange": {
-    "from": "2026-11-17",
-    "to": "2026-12-16"
+    "from": "2026-11-18",
+    "to": "2026-12-17"
   },
   "backfillStats": {
     "status": "complete",
     "errors": []
-  },
-  "summaryPipeline": {
-    "lastGeneratedAt": "2026-12-16T17:31:08Z",
-    "lastCheckpointAt": "2026-12-16T17:31:08Z",
-    "generatedThisRun": 3,
-    "failedThisRun": 0,
-    "processedThisRun": 3,
-    "totalCandidatesThisRun": 3,
-    "sourceCounts": {
-      "crossref-abstract": 3
-    },
-    "mode": "question-led-four-point-guide-non-thinking",
-    "promptVersion": 3,
-    "maxAttemptsPerPaper": 10,
-    "failurePolicy": "continue-through-batch",
-    "thinkingMode": "disabled",
-    "checkpointEvery": 5,
-    "status": "complete"
   }
 }
