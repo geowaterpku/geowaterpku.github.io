@@ -330,7 +330,11 @@
       "dateSource": "crossref:published-online",
       "matchedKeywords": [
         "floods"
-      ]
+      ],
+      "summaryZh": "新在哪里：把社会脆弱性上升与洪泛区土地开发叠加，识别出官方洪水区内的复合风险热点，而非只看洪水危险性本身。\n有意思的现象：热点仅占约5%的社区，却占27%的救灾申请和37%的救灾拨款，且保险赔付缺口更大。\n怎么解释：作者用街区组尺度叠加2000—2023年脆弱性、开发与洪水区数据，并用联邦救灾记录独立印证；属空间重叠与相关，未证明因果机制。\n为什么重要：提示洪水保险与土地利用政策不能只看危险性地图，还需纳入脆弱性和开发变化，以识别损失与负担不均的高风险区域。",
+      "summarySource": "publisher-description",
+      "summaryGeneratedAt": "2026-12-19T01:30:03Z",
+      "summaryPromptVersion": 3
     },
     {
       "id": "3b7efa87f8d76410",
@@ -344,7 +348,11 @@
       "dateSource": "crossref:published-online",
       "matchedKeywords": [
         "global hydrology"
-      ]
+      ],
+      "summaryZh": "新在哪里：把JRC长期水体出现频率当作高置信训练样本，用随机森林结合动态水文气象与地形因子，重建1985–2022年全球30米月度地表水分布，填补卫星观测的时空空缺。\n有意思的现象：模型在六大洲十个流域的留一流域交叉验证平均总体精度仍达89.35%，说明跨区域可迁移；地形流指数与历史水体出现频率是最有影响的预测因子，且更高分辨率DEM和降水输入能提升精度，但提升幅度随空间和季节变化。\n怎么解释：作者用独立Landsat/Sentinel-2观测、1600个人工解译样本和留一流域验证支撑精度，并以变量重要性说明地形对蓄水潜力的控制与历史水体持续性的互补作用；但明确这是统计预测贡献，不是水文因果机制。\n为什么重要：为现有卫星水体产品提供可互补的连续高分辨率时间序列，便于缺测时段的水体监测与水资源分析；作者强调它是统计重建而非物理水文过程模型，历史重建可靠性仍受人类活动等信息缺失限制。",
+      "summarySource": "crossref-abstract",
+      "summaryGeneratedAt": "2026-12-19T01:30:09Z",
+      "summaryPromptVersion": 3
     },
     {
       "id": "da3bd817e29a684d",
@@ -1169,5 +1177,24 @@
   "backfillStats": {
     "status": "complete",
     "errors": []
+  },
+  "summaryPipeline": {
+    "lastGeneratedAt": "2026-12-19T01:30:09Z",
+    "lastCheckpointAt": "2026-12-19T01:30:09Z",
+    "generatedThisRun": 2,
+    "failedThisRun": 0,
+    "processedThisRun": 2,
+    "totalCandidatesThisRun": 2,
+    "sourceCounts": {
+      "publisher-description": 1,
+      "crossref-abstract": 1
+    },
+    "mode": "question-led-four-point-guide-non-thinking",
+    "promptVersion": 3,
+    "maxAttemptsPerPaper": 10,
+    "failurePolicy": "continue-through-batch",
+    "thinkingMode": "disabled",
+    "checkpointEvery": 5,
+    "status": "complete"
   }
 }
