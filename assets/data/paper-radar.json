@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-18T01:38:32Z",
+  "generatedAt": "2026-12-19T01:29:57Z",
   "timezone": "Asia/Shanghai",
-  "targetDate": "2026-12-17",
+  "targetDate": "2026-12-18",
   "windowDays": 30,
   "keywords": [
     "river modeling",
@@ -16,16 +16,6 @@
     "description": "Curated geoscience, hydrology, climate and Earth-observation journals, plus Nature, Science and PNAS."
   },
   "crawlHistory": {
-    "2026-11-18": {
-      "status": "success",
-      "source": "google-scholar+crossref",
-      "crawledAt": "2026-11-18T17:32:48Z",
-      "paperCount": 2,
-      "scannedScholarResults": 108,
-      "scannedCrossrefResults": 558,
-      "errors": [],
-      "supplementErrors": []
-    },
     "2026-11-19": {
       "status": "success",
       "source": "google-scholar+crossref",
@@ -315,9 +305,47 @@
       "scannedCrossrefResults": 677,
       "errors": [],
       "supplementErrors": []
+    },
+    "2026-12-18": {
+      "status": "success",
+      "source": "google-scholar+crossref",
+      "crawledAt": "2026-12-19T01:29:57Z",
+      "paperCount": 2,
+      "scannedScholarResults": 110,
+      "scannedCrossrefResults": 695,
+      "errors": [],
+      "supplementErrors": []
     }
   },
   "papers": [
+    {
+      "id": "eb811e6310b6ec40",
+      "title": "Increasing vulnerability and development coincide with higher flood costs across the United States",
+      "journal": "Communications Earth & Environment",
+      "authors": "Annyca Tabassum, Wanyun Shao",
+      "link": "https://doi.org/10.1038/s43247-026-04292-3",
+      "doi": "10.1038/s43247-026-04292-3",
+      "publicationDate": "2026-12-18",
+      "datePrecision": "day",
+      "dateSource": "crossref:published-online",
+      "matchedKeywords": [
+        "floods"
+      ]
+    },
+    {
+      "id": "3b7efa87f8d76410",
+      "title": "Improving Earth Observation in Hydrology: High-Resolution Spatiotemporal Modeling of Global Surface Water Based on Multi-Source Geospatial Data and Machine Learning",
+      "journal": "Remote Sensing",
+      "authors": "Xiaolan Yin, Zhenguo Niu, Yinghai Ke, Demin Zhou, Bingbo Gao",
+      "link": "https://doi.org/10.3390/rs18244391",
+      "doi": "10.3390/rs18244391",
+      "publicationDate": "2026-12-18",
+      "datePrecision": "day",
+      "dateSource": "crossref:published-online",
+      "matchedKeywords": [
+        "global hydrology"
+      ]
+    },
     {
       "id": "da3bd817e29a684d",
       "title": "Rating surfaces for quantifying compound flooding at points of interest",
@@ -1130,70 +1158,16 @@
       "summarySource": "title-only",
       "summaryGeneratedAt": "2026-11-19T17:39:43Z",
       "summaryPromptVersion": 3
-    },
-    {
-      "id": "614cc65c236cf92b",
-      "title": "Process diagnostics of snowmelt runoff in global hydrological and land surface models – Part 2: Are more complex models better?",
-      "journal": "Hydrology and Earth System Sciences",
-      "authors": "Xiangyong Lei, Haomei Lin, Kaihao Zheng, Peirong Lin",
-      "link": "https://doi.org/10.5194/hess-30-7121-2026",
-      "doi": "10.5194/hess-30-7121-2026",
-      "publicationDate": "2026-11-18",
-      "datePrecision": "day",
-      "dateSource": "crossref:published-online",
-      "matchedKeywords": [
-        "global hydrology"
-      ],
-      "summaryZh": "新在哪里：首次用可追溯的树状评分把13个全球模型的雪过程复杂度量化，系统检验复杂度与融雪径流三方面表现的关系。\n有意思的现象：复杂度只与径流重心时间弱正相关（r=0.32），与总量和峰值几乎无关；换用GSWP3-W5E5强迫后该相关升至0.81。\n怎么解释：作者按过程逐项打分并分组比较，属相关分析；摘要未给出因果机制，仅提示时间模拟更依赖复杂过程，且受流域复杂度和强迫、校准状态调节。\n为什么重要：提醒别把加复杂度当万能药，改进融雪时间可优先细化融化等过程，而径流总量和洪峰更需关键过程的系统均衡表达。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-11-18T17:32:53Z",
-      "summaryPromptVersion": 3
-    },
-    {
-      "id": "ac10a5a6a6e17402",
-      "title": "Assessing the contribution of extratropical cyclones to river floods that caused property damage in Quebec, Canada",
-      "journal": "Hydrology and Earth System Sciences",
-      "authors": "Clarence Gagnon, Daniel F. Nadeau, Alejandro Di Luca, Benoit Brault, Romane Hamon, Nicolas L. Roy, Marc-André Bourgault, François Anctil",
-      "link": "https://doi.org/10.5194/hess-30-7101-2026",
-      "doi": "10.5194/hess-30-7101-2026",
-      "publicationDate": "2026-11-18",
-      "datePrecision": "day",
-      "dateSource": "crossref:published-online",
-      "matchedKeywords": [
-        "floods"
-      ],
-      "summaryZh": "新在哪里：首次量化温带气旋对加拿大魁北克1991—2020年498次河流洪水的贡献，并对比了致洪与非致洪气旋的路径和停留特征。\n有意思的现象：72.7%的洪水事件中气旋贡献达高至极高水平，但仅5个致洪气旋就对应了51%的财政救助申请，说明高气旋贡献并不等于大范围洪灾。\n怎么解释：作者用重建径流、政府救助申请、气旋路径和降水数据识别洪水与相关气旋，以洪水窗口内气旋相关降雨占比定义贡献；摘要主要报告统计特征与路径差异，未给出明确的机制解释。\n为什么重要：把洪水的大气成因落到具体气旋路径和停留时间上，提示仅看气旋降雨贡献不足以判断洪灾影响大小，为北美东北部洪水成因分析和风险评估提供了可迁移的方法框架。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-11-18T17:32:57Z",
-      "summaryPromptVersion": 3
     }
   ],
   "backfillVersion": 2,
-  "backfillCompletedAt": "2026-12-18T01:38:32Z",
+  "backfillCompletedAt": "2026-12-19T01:29:57Z",
   "backfillRange": {
-    "from": "2026-11-18",
-    "to": "2026-12-17"
+    "from": "2026-11-19",
+    "to": "2026-12-18"
   },
   "backfillStats": {
     "status": "complete",
     "errors": []
-  },
-  "summaryPipeline": {
-    "lastGeneratedAt": "2026-12-18T01:38:37Z",
-    "lastCheckpointAt": "2026-12-18T01:38:37Z",
-    "generatedThisRun": 1,
-    "failedThisRun": 0,
-    "processedThisRun": 1,
-    "totalCandidatesThisRun": 1,
-    "sourceCounts": {
-      "crossref-abstract": 1
-    },
-    "mode": "question-led-four-point-guide-non-thinking",
-    "promptVersion": 3,
-    "maxAttemptsPerPaper": 10,
-    "failurePolicy": "continue-through-batch",
-    "thinkingMode": "disabled",
-    "checkpointEvery": 5,
-    "status": "complete"
   }
 }
