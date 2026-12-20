@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-18T09:30:21.697053+00:00",
+  "updated": "2026-12-20T09:18:06.674535+00:00",
   "period": "all_time",
-  "total": 251,
+  "total": 254,
   "countries": [
     {
       "country": "United States",
-      "visits": 157
+      "visits": 159
     },
     {
       "country": "China",
-      "visits": 52
+      "visits": 53
     },
     {
       "country": "Hong Kong",
