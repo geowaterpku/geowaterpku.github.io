@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-20T01:11:47Z",
+  "generatedAt": "2026-12-21T01:28:53Z",
   "timezone": "Asia/Shanghai",
-  "targetDate": "2026-12-19",
+  "targetDate": "2026-12-20",
   "windowDays": 30,
   "keywords": [
     "river modeling",
@@ -16,16 +16,6 @@
     "description": "Curated geoscience, hydrology, climate and Earth-observation journals, plus Nature, Science and PNAS."
   },
   "crawlHistory": {
-    "2026-11-20": {
-      "status": "success",
-      "source": "google-scholar+crossref",
-      "crawledAt": "2026-11-20T17:15:55Z",
-      "paperCount": 1,
-      "scannedScholarResults": 110,
-      "scannedCrossrefResults": 517,
-      "errors": [],
-      "supplementErrors": []
-    },
     "2026-11-21": {
       "status": "success",
       "source": "google-scholar+crossref",
@@ -315,9 +305,33 @@
       "scannedCrossrefResults": 150,
       "errors": [],
       "supplementErrors": []
+    },
+    "2026-12-20": {
+      "status": "success",
+      "source": "google-scholar+crossref",
+      "crawledAt": "2026-12-21T01:28:53Z",
+      "paperCount": 1,
+      "scannedScholarResults": 110,
+      "scannedCrossrefResults": 174,
+      "errors": [],
+      "supplementErrors": []
     }
   },
   "papers": [
+    {
+      "id": "a611f46023680235",
+      "title": "Infrastructure exposure to coastal flooding increases unevenly across Europe under sea-level rise",
+      "journal": "Communications Earth & Environment",
+      "authors": "Rémi Thiéblemont, Gonéri Le Cozannet, Robert J. Nicholls, Vincent Bascoul, Jérémy Rohmer, Elco E. Koks, Joël De Plaen, Alexandra Toimil, Athanasios T. Vafeidis, Hedda Bonatz, Vanessa Völz, Ulysse Pasquier, Daniel Lincke, Iñigo J. Losada, Melisa Menéndez, Arjen P. Luijendijk",
+      "link": "https://doi.org/10.1038/s43247-026-04281-6",
+      "doi": "10.1038/s43247-026-04281-6",
+      "publicationDate": "2026-12-20",
+      "datePrecision": "day",
+      "dateSource": "crossref:published-online",
+      "matchedKeywords": [
+        "floods"
+      ]
+    },
     {
       "id": "eb811e6310b6ec40",
       "title": "Increasing vulnerability and development coincide with higher flood costs across the United States",
@@ -1076,31 +1090,13 @@
       "summarySource": "crossref-abstract",
       "summaryGeneratedAt": "2026-11-23T18:31:54Z",
       "summaryPromptVersion": 3
-    },
-    {
-      "id": "711d0d319d907b65",
-      "title": "From Moisture Transport to Extreme Rainfall: A Framework for Identifying Standalone Atmospheric Predictors and Mechanisms in a Flood‐Prone Tropical Basin",
-      "journal": "Journal of Geophysical Research: Atmospheres",
-      "authors": "Rajat Choudhary, C. T. Dhanya",
-      "link": "https://doi.org/10.1029/2026jd046704",
-      "doi": "10.1029/2026jd046704",
-      "publicationDate": "2026-11-20",
-      "datePrecision": "day",
-      "dateSource": "crossref:published-online",
-      "matchedKeywords": [
-        "floods"
-      ],
-      "summaryZh": "新在哪里：用拉格朗日水汽源诊断把Periyar流域232次极端降雨逐一追溯到水汽来源，将海洋/陆地源贡献的季节演变与多因子环流条件联系起来。\n有意思的现象：海洋源贡献随季风推进从约88%–95%持续下降，陆地源从4.5%–12.12%上升；2015–2020年6月持续性强降雨事件减少、8月增多，分别对应SAM正、负位相。\n怎么解释：作者将强降雨的水汽盈余归因于低压系统、马斯克林高压、位涡和SAM的复杂相互作用；2018年8月喀拉拉洪水是例证，但摘要只报告了统计关联与多因子共现，未证明因果机制。\n为什么重要：指出极端降雨的水汽来源与环流因子随季风阶段变化，且2015年后8月持续事件影响因子显著增强，为流域尺度洪水预警和本地防洪策略提供可追踪的预测线索。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-11-20T17:16:00Z",
-      "summaryPromptVersion": 3
     }
   ],
   "backfillVersion": 2,
-  "backfillCompletedAt": "2026-12-20T01:11:47Z",
+  "backfillCompletedAt": "2026-12-21T01:28:53Z",
   "backfillRange": {
-    "from": "2026-11-20",
-    "to": "2026-12-19"
+    "from": "2026-11-21",
+    "to": "2026-12-20"
   },
   "backfillStats": {
     "status": "complete",
