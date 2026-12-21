@@ -330,7 +330,11 @@
       "dateSource": "crossref:published-online",
       "matchedKeywords": [
         "hydroclimate"
-      ]
+      ],
+      "summaryZh": "新在哪里：首次用LAI匹配的返青—衰老配对，在渭河流域量化同叶面积下碳吸收与蒸散的功能差异，并检验其水文气候预测信息。\n有意思的现象：长期中位GPP和ET对比在89.6%和96.0%的粗网格为负，但25.84%的年记录出现符号反转，说明季节功能不对称并不稳定。\n怎么解释：摘要主要报告现象，未给出明确的机制解释；仅通过空间块、前向时间和时空联合交叉验证，显示阶段间对比比配对均值状态携带更多预测信息。\n为什么重要：表明仅凭LAI相同不能推断碳—水交换等价，季节对比可作为GPP/ET响应的预测特征，且ET对能量特征的额外信息更敏感。",
+      "summarySource": "crossref-abstract",
+      "summaryGeneratedAt": "2026-12-21T18:14:31Z",
+      "summaryPromptVersion": 3
     },
     {
       "id": "a611f46023680235",
@@ -1119,5 +1123,23 @@
   "backfillStats": {
     "status": "complete",
     "errors": []
+  },
+  "summaryPipeline": {
+    "lastGeneratedAt": "2026-12-21T18:14:31Z",
+    "lastCheckpointAt": "2026-12-21T18:14:31Z",
+    "generatedThisRun": 1,
+    "failedThisRun": 0,
+    "processedThisRun": 1,
+    "totalCandidatesThisRun": 1,
+    "sourceCounts": {
+      "crossref-abstract": 1
+    },
+    "mode": "question-led-four-point-guide-non-thinking",
+    "promptVersion": 3,
+    "maxAttemptsPerPaper": 10,
+    "failurePolicy": "continue-through-batch",
+    "thinkingMode": "disabled",
+    "checkpointEvery": 5,
+    "status": "complete"
   }
 }
