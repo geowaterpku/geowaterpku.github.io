@@ -330,7 +330,11 @@
       "dateSource": "crossref:published-online",
       "matchedKeywords": [
         "floods"
-      ]
+      ],
+      "summaryZh": "新在哪里：首次把动态洪水模拟与对象级资产数据库结合，在欧洲尺度上给出一致的沿海基础设施暴露评估，并纳入政策保护标准情景。\n有意思的现象：约230万栋建筑位于百年一遇洪水区，但计入保护标准后暴露降一到两个数量级；然而在0.44米海平面上升下，建筑暴露仍将翻倍以上，且法国、西班牙等保护标准较低的国家城市中心暴露增长最快。\n怎么解释：作者用保护情景对比揭示政策标准对暴露基线的塑造作用，并指出暴露增长与各国保护标准差异相关；摘要主要报告情景模拟结果，未给出因果机制解释。\n为什么重要：表明现有保护标准虽大幅压低当前暴露，却不足以抵消海平面上升带来的增长，且暴露增长在国别间不均，可为欧洲适应规划的优先排序提供依据。",
+      "summarySource": "crossref-abstract",
+      "summaryGeneratedAt": "2026-12-21T01:28:57Z",
+      "summaryPromptVersion": 3
     },
     {
       "id": "eb811e6310b6ec40",
@@ -1101,5 +1105,23 @@
   "backfillStats": {
     "status": "complete",
     "errors": []
+  },
+  "summaryPipeline": {
+    "lastGeneratedAt": "2026-12-21T01:28:57Z",
+    "lastCheckpointAt": "2026-12-21T01:28:57Z",
+    "generatedThisRun": 1,
+    "failedThisRun": 0,
+    "processedThisRun": 1,
+    "totalCandidatesThisRun": 1,
+    "sourceCounts": {
+      "crossref-abstract": 1
+    },
+    "mode": "question-led-four-point-guide-non-thinking",
+    "promptVersion": 3,
+    "maxAttemptsPerPaper": 10,
+    "failurePolicy": "continue-through-batch",
+    "thinkingMode": "disabled",
+    "checkpointEvery": 5,
+    "status": "complete"
   }
 }
