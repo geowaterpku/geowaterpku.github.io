@@ -330,7 +330,11 @@
       "dateSource": "crossref:published-online",
       "matchedKeywords": [
         "global hydrology"
-      ]
+      ],
+      "summaryZh": "新在哪里：首次用日平均对流云顶高度离线诊断闪电，把评估从4个显式模拟闪电的CMIP6模型扩展到7个，系统检验热带闪电气候态的可信度。\n有意思的现象：只有CESM和MRI两个模型能较大程度再现观测的闪电分布，其余模型偏差明显；且离线诊断与显式模拟的表现差异不大，说明问题不在方案本身。\n怎么解释：作者认为模型表现更取决于能否准确刻画对流环境，尤其是云顶气压和云冰分布；这是基于模型间表现差异的关联判断，摘要未证明因果机制。\n为什么重要：当前CMIP6热带闪电模拟存在显著偏差，直接削弱未来闪电预估的可信度，也提示改进重点应放在对流环境表征而非闪电参数化方案。",
+      "summarySource": "crossref-abstract",
+      "summaryGeneratedAt": "2026-12-22T16:17:09Z",
+      "summaryPromptVersion": 3
     },
     {
       "id": "dfa07d6fcfc42dea",
@@ -1137,5 +1141,23 @@
   "backfillStats": {
     "status": "complete",
     "errors": []
+  },
+  "summaryPipeline": {
+    "lastGeneratedAt": "2026-12-22T16:17:09Z",
+    "lastCheckpointAt": "2026-12-22T16:17:09Z",
+    "generatedThisRun": 1,
+    "failedThisRun": 0,
+    "processedThisRun": 1,
+    "totalCandidatesThisRun": 1,
+    "sourceCounts": {
+      "crossref-abstract": 1
+    },
+    "mode": "question-led-four-point-guide-non-thinking",
+    "promptVersion": 3,
+    "maxAttemptsPerPaper": 10,
+    "failurePolicy": "continue-through-batch",
+    "thinkingMode": "disabled",
+    "checkpointEvery": 5,
+    "status": "complete"
   }
 }
