@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-21T18:14:28Z",
+  "generatedAt": "2026-12-22T16:17:04Z",
   "timezone": "Asia/Shanghai",
-  "targetDate": "2026-12-21",
+  "targetDate": "2026-12-22",
   "windowDays": 30,
   "keywords": [
     "river modeling",
@@ -16,16 +16,6 @@
     "description": "Curated geoscience, hydrology, climate and Earth-observation journals, plus Nature, Science and PNAS."
   },
   "crawlHistory": {
-    "2026-11-22": {
-      "status": "success",
-      "source": "google-scholar+crossref",
-      "crawledAt": "2026-11-22T16:39:12Z",
-      "paperCount": 0,
-      "scannedScholarResults": 110,
-      "scannedCrossrefResults": 72,
-      "errors": [],
-      "supplementErrors": []
-    },
     "2026-11-23": {
       "status": "success",
       "source": "google-scholar+crossref",
@@ -315,9 +305,33 @@
       "scannedCrossrefResults": 551,
       "errors": [],
       "supplementErrors": []
+    },
+    "2026-12-22": {
+      "status": "success",
+      "source": "google-scholar+crossref",
+      "crawledAt": "2026-12-22T16:17:04Z",
+      "paperCount": 1,
+      "scannedScholarResults": 110,
+      "scannedCrossrefResults": 478,
+      "errors": [],
+      "supplementErrors": []
     }
   },
   "papers": [
+    {
+      "id": "d406c5e46d4ab6cc",
+      "title": "Do CMIP6 Models Reliably Represent Tropical Lightning Activity Using Cloud-Top Height Based Parameterizations?",
+      "journal": "Environmental Research Letters",
+      "authors": "Pavan R Vaidya, Somnath Baidya Roy",
+      "link": "https://doi.org/10.1088/1748-9326/aecd98",
+      "doi": "10.1088/1748-9326/aecd98",
+      "publicationDate": "2026-12-22",
+      "datePrecision": "day",
+      "dateSource": "crossref:published-online",
+      "matchedKeywords": [
+        "global hydrology"
+      ]
+    },
     {
       "id": "dfa07d6fcfc42dea",
       "title": "LAI-Matched Remote Sensing Reveals Seasonal Carbon–Water Functional Asymmetry and Hydroclimatic Predictive Information",
@@ -1115,31 +1129,13 @@
     }
   ],
   "backfillVersion": 2,
-  "backfillCompletedAt": "2026-12-21T18:14:28Z",
+  "backfillCompletedAt": "2026-12-22T16:17:04Z",
   "backfillRange": {
-    "from": "2026-11-22",
-    "to": "2026-12-21"
+    "from": "2026-11-23",
+    "to": "2026-12-22"
   },
   "backfillStats": {
     "status": "complete",
     "errors": []
-  },
-  "summaryPipeline": {
-    "lastGeneratedAt": "2026-12-21T18:14:31Z",
-    "lastCheckpointAt": "2026-12-21T18:14:31Z",
-    "generatedThisRun": 1,
-    "failedThisRun": 0,
-    "processedThisRun": 1,
-    "totalCandidatesThisRun": 1,
-    "sourceCounts": {
-      "crossref-abstract": 1
-    },
-    "mode": "question-led-four-point-guide-non-thinking",
-    "promptVersion": 3,
-    "maxAttemptsPerPaper": 10,
-    "failurePolicy": "continue-through-batch",
-    "thinkingMode": "disabled",
-    "checkpointEvery": 5,
-    "status": "complete"
   }
 }
