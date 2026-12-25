@@ -330,7 +330,11 @@
       "dateSource": "crossref:published-online",
       "matchedKeywords": [
         "hydroclimate"
-      ]
+      ],
+      "summaryZh": "新在哪里：首次在兴都库什—喜马拉雅山区把植被绿度趋势与干旱敏感性放在同一框架下，识别出土壤水分变化格局是空间差异的首要预测因子，并给出随海拔和植被类型分异的解释框架。\n有意思的现象：87%像元变绿，但76%显著耦合像元呈正相关，说明绿度提升仍受水分限制；干旱记忆呈双峰（1个月与12个月）；土壤水分效应在3–4公里处反号，解释力从R²=0.71骤降至0.15。\n怎么解释：作者用土壤水分长期变干与年际变率增大这一空间格局作为最强预测因子（解释约45%方差），并指出2–3公里是土壤水分控制热点、3–4公里以上季风与冰冻圈机制叠加；这是统计关联而非因果证明。\n为什么重要：提示山区干旱监测不能套用单一海拔或植被类型的响应假设，需按海拔带和土地覆盖分别设定敏感性，尤其关注2–3公里过渡带和森林的温度关联。",
+      "summarySource": "crossref-abstract",
+      "summaryGeneratedAt": "2026-12-25T02:51:46Z",
+      "summaryPromptVersion": 3
     },
     {
       "id": "a6c2c7f5b4d25ea6",
@@ -344,7 +348,11 @@
       "dateSource": "crossref:published",
       "matchedKeywords": [
         "floods"
-      ]
+      ],
+      "summaryZh": "研究什么：城市洪水情境下新污染物带来的风险，关注洪涝与新污染物风险的关联。\n为什么值得关注：城市洪涝频发且新污染物受关注，二者叠加的风险值得环境与水文研究重视。",
+      "summarySource": "title-only",
+      "summaryGeneratedAt": "2026-12-25T02:51:49Z",
+      "summaryPromptVersion": 3
     },
     {
       "id": "d406c5e46d4ab6cc",
@@ -1133,5 +1141,24 @@
   "backfillStats": {
     "status": "complete",
     "errors": []
+  },
+  "summaryPipeline": {
+    "lastGeneratedAt": "2026-12-25T02:51:49Z",
+    "lastCheckpointAt": "2026-12-25T02:51:49Z",
+    "generatedThisRun": 2,
+    "failedThisRun": 0,
+    "processedThisRun": 2,
+    "totalCandidatesThisRun": 2,
+    "sourceCounts": {
+      "crossref-abstract": 1,
+      "title-only": 1
+    },
+    "mode": "question-led-four-point-guide-non-thinking",
+    "promptVersion": 3,
+    "maxAttemptsPerPaper": 10,
+    "failurePolicy": "continue-through-batch",
+    "thinkingMode": "disabled",
+    "checkpointEvery": 5,
+    "status": "complete"
   }
 }
