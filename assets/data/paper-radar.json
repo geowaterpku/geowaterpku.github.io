@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-24T02:58:21Z",
+  "generatedAt": "2026-12-25T02:51:42Z",
   "timezone": "Asia/Shanghai",
-  "targetDate": "2026-12-23",
+  "targetDate": "2026-12-24",
   "windowDays": 30,
   "keywords": [
     "river modeling",
@@ -16,16 +16,6 @@
     "description": "Curated geoscience, hydrology, climate and Earth-observation journals, plus Nature, Science and PNAS."
   },
   "crawlHistory": {
-    "2026-11-24": {
-      "status": "success",
-      "source": "google-scholar+crossref",
-      "crawledAt": "2026-11-24T17:59:47Z",
-      "paperCount": 1,
-      "scannedScholarResults": 110,
-      "scannedCrossrefResults": 543,
-      "errors": [],
-      "supplementErrors": []
-    },
     "2026-11-25": {
       "status": "success",
       "source": "google-scholar+crossref",
@@ -315,9 +305,47 @@
       "scannedCrossrefResults": 495,
       "errors": [],
       "supplementErrors": []
+    },
+    "2026-12-24": {
+      "status": "success",
+      "source": "google-scholar+crossref",
+      "crawledAt": "2026-12-25T02:51:42Z",
+      "paperCount": 2,
+      "scannedScholarResults": 110,
+      "scannedCrossrefResults": 433,
+      "errors": [],
+      "supplementErrors": []
     }
   },
   "papers": [
+    {
+      "id": "6d769e1a8629d976",
+      "title": "Greening Alongside Spatial Drought Sensitivity: Hydroclimatic Associations With SIF–Drought Coupling Across the Hindu Kush Himalaya",
+      "journal": "Journal of Geophysical Research: Biogeosciences",
+      "authors": "Gerverse Kamukama Ebaju, Fangmin Zhang, Kyaw Than Oo, Moneh Conteh, Zhen Yu, Nakabugo Rhoda",
+      "link": "https://doi.org/10.1029/2026jg010318",
+      "doi": "10.1029/2026jg010318",
+      "publicationDate": "2026-12-24",
+      "datePrecision": "day",
+      "dateSource": "crossref:published-online",
+      "matchedKeywords": [
+        "hydroclimate"
+      ]
+    },
+    {
+      "id": "a6c2c7f5b4d25ea6",
+      "title": "Emerging pollutant risks in urban floods",
+      "journal": "Science",
+      "authors": "Licheng Peng, Yanping Fan, Hanxu Bu, Yifei Sun",
+      "link": "https://doi.org/10.1126/science.aen4515",
+      "doi": "10.1126/science.aen4515",
+      "publicationDate": "2026-12-24",
+      "datePrecision": "day",
+      "dateSource": "crossref:published",
+      "matchedKeywords": [
+        "floods"
+      ]
+    },
     {
       "id": "d406c5e46d4ab6cc",
       "title": "Do CMIP6 Models Reliably Represent Tropical Lightning Activity Using Cloud-Top Height Based Parameterizations?",
@@ -1094,31 +1122,13 @@
       "summarySource": "crossref-abstract",
       "summaryGeneratedAt": "2026-11-25T17:27:48Z",
       "summaryPromptVersion": 3
-    },
-    {
-      "id": "4846309e803e6ff7",
-      "title": "Elevation effectiveness and equity across flood-frequency conditions: a 30-year cost-effectiveness analysis in post-Katrina Louisiana",
-      "journal": "Natural Hazards",
-      "authors": "Ayat Al Assi, Eric Tate, Fuad Hasan, Rubayet Bin Mostafiz, Carol J. Friedland",
-      "link": "https://doi.org/10.1007/s11069-026-08469-z",
-      "doi": "10.1007/s11069-026-08469-z",
-      "publicationDate": "2026-11-24",
-      "datePrecision": "day",
-      "dateSource": "crossref:published-online",
-      "matchedKeywords": [
-        "floods"
-      ],
-      "summaryZh": "新在哪里：首次把30年联邦住宅抬高工程的成本效益，按洪水频率分组并对照普查区种族构成，揭示“按风险分配”本身也能造成保护不均。\n有意思的现象：10年一遇洪水淹没的房屋，抬高后风险降约95%；仅200年一遇及更稀有洪水淹没的房屋只降54%，而后者非白人比例更高，68%成本有效项目落在白人为主普查区。\n怎么解释：作者用财产级分析表明，基线洪水风险是避免损失的主导预测因子，普查区种族构成的关联小且不显著（p=0.07）；差异主要来自不同种族构成普查区所处洪水条件不同，而非同等暴露财产间存在差别，属相关而非因果机制。\n为什么重要：说明即使项目选择无偏见，基于风险的资源分配也会因洪水条件与人口分布的空间错配产生保护不平等；公平加权只在权重足够强时才能把中等效益项目推过成本有效门槛。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-11-24T17:59:53Z",
-      "summaryPromptVersion": 3
     }
   ],
   "backfillVersion": 2,
-  "backfillCompletedAt": "2026-12-24T02:58:21Z",
+  "backfillCompletedAt": "2026-12-25T02:51:42Z",
   "backfillRange": {
-    "from": "2026-11-24",
-    "to": "2026-12-23"
+    "from": "2026-11-25",
+    "to": "2026-12-24"
   },
   "backfillStats": {
     "status": "complete",
