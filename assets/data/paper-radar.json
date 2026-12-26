@@ -331,7 +331,11 @@
       "matchedKeywords": [
         "floods",
         "river modeling"
-      ]
+      ],
+      "summaryZh": "新在哪里：首次检验多时相统计型SAR洪水提取产品（RST-FLOOD）能否作为水力模拟的空间分布式参照，弥补业务化洪水范围信息缺失时的评估空白。\n有意思的现象：模拟与卫星提取的淹没范围总体吻合（F1约78%），但仅把模拟范围截取到卫星过境时刻（洪峰后10–15小时），模型独有的淹没面积就从17.6降到10.0 km²，精确率升至91.5%，F2由65.4%升至71.8%。\n怎么解释：作者用洪峰与卫星过境的时间错位解释这一差异，并以不同检测阈值下一致性指标最多变动16.7个百分点说明结果对提取配置敏感；摘要主要报告现象与敏感性，未给出机制性因果解释。\n为什么重要：表明在缺乏业务化淹没范围资料的流域，统计型SAR提取可为水力模型提供互补的空间一致性检验，但跨事件、跨流域的可迁移性仍需验证。",
+      "summarySource": "crossref-abstract",
+      "summaryGeneratedAt": "2026-12-26T02:36:07Z",
+      "summaryPromptVersion": 3
     },
     {
       "id": "6d769e1a8629d976",
@@ -1138,5 +1142,23 @@
   "backfillStats": {
     "status": "complete",
     "errors": []
+  },
+  "summaryPipeline": {
+    "lastGeneratedAt": "2026-12-26T02:36:07Z",
+    "lastCheckpointAt": "2026-12-26T02:36:07Z",
+    "generatedThisRun": 1,
+    "failedThisRun": 0,
+    "processedThisRun": 1,
+    "totalCandidatesThisRun": 1,
+    "sourceCounts": {
+      "crossref-abstract": 1
+    },
+    "mode": "question-led-four-point-guide-non-thinking",
+    "promptVersion": 3,
+    "maxAttemptsPerPaper": 10,
+    "failurePolicy": "continue-through-batch",
+    "thinkingMode": "disabled",
+    "checkpointEvery": 5,
+    "status": "complete"
   }
 }
