@@ -330,7 +330,11 @@
       "dateSource": "crossref:published-online",
       "matchedKeywords": [
         "floods"
-      ]
+      ],
+      "summaryZh": "新在哪里：把旱转涝识别从月尺度推进到日尺度，既能精确定位转换时刻，又能刻画干旱与洪水各阶段的时长、统计稀有性和水量盈亏。\n有意思的现象：传统方法只能“检测到”旱转涝，却说不清转换何时发生、前后两段各有多极端；新框架可同时追踪事件影响区的动态演变与消散。\n怎么解释：靠三点方法设计——用逐时点多尺度频率分析替代游程理论刻画洪水前瞬时干旱，对未平滑的短历时洪水信号做多尺度稀有性分析，并在相邻时步同步整合旱、涝两相特征；与两种先进日尺度方法对比验证。\n为什么重要：为旱转涝这类复合极端事件提供可分解的阶段信息，有助于更准确地评估其风险、影响范围与演变过程，而不只是判断是否发生。",
+      "summarySource": "crossref-abstract",
+      "summaryGeneratedAt": "2026-12-27T01:50:59Z",
+      "summaryPromptVersion": 3
     },
     {
       "id": "e6a3b0a435f4af28",
@@ -1119,5 +1123,23 @@
   "backfillStats": {
     "status": "complete",
     "errors": []
+  },
+  "summaryPipeline": {
+    "lastGeneratedAt": "2026-12-27T01:50:59Z",
+    "lastCheckpointAt": "2026-12-27T01:50:59Z",
+    "generatedThisRun": 1,
+    "failedThisRun": 0,
+    "processedThisRun": 1,
+    "totalCandidatesThisRun": 1,
+    "sourceCounts": {
+      "crossref-abstract": 1
+    },
+    "mode": "question-led-four-point-guide-non-thinking",
+    "promptVersion": 3,
+    "maxAttemptsPerPaper": 10,
+    "failurePolicy": "continue-through-batch",
+    "thinkingMode": "disabled",
+    "checkpointEvery": 5,
+    "status": "complete"
   }
 }
