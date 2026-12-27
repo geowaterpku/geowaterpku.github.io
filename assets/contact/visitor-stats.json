@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-26T09:52:50.098817+00:00",
+  "updated": "2026-12-27T10:12:28.630199+00:00",
   "period": "all_time",
-  "total": 262,
+  "total": 265,
   "countries": [
     {
       "country": "United States",
-      "visits": 162
+      "visits": 163
     },
     {
       "country": "China",
@@ -24,6 +24,10 @@
       "visits": 5
     },
     {
+      "country": "Japan",
+      "visits": 5
+    },
+    {
       "country": "Pakistan",
       "visits": 5
     },
@@ -33,10 +37,6 @@
     },
     {
       "country": "Algeria",
-      "visits": 3
-    },
-    {
-      "country": "Japan",
       "visits": 3
     },
     {
