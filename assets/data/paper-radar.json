@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-28T02:26:44Z",
+  "generatedAt": "2026-12-28T17:04:44Z",
   "timezone": "Asia/Shanghai",
-  "targetDate": "2026-12-27",
+  "targetDate": "2026-12-28",
   "windowDays": 30,
   "keywords": [
     "river modeling",
@@ -16,16 +16,6 @@
     "description": "Curated geoscience, hydrology, climate and Earth-observation journals, plus Nature, Science and PNAS."
   },
   "crawlHistory": {
-    "2026-11-28": {
-      "status": "success",
-      "source": "google-scholar+crossref",
-      "crawledAt": "2026-11-28T17:10:57Z",
-      "paperCount": 2,
-      "scannedScholarResults": 110,
-      "scannedCrossrefResults": 168,
-      "errors": [],
-      "supplementErrors": []
-    },
     "2026-11-29": {
       "status": "success",
       "source": "google-scholar+crossref",
@@ -313,6 +303,16 @@
       "paperCount": 0,
       "scannedScholarResults": 110,
       "scannedCrossrefResults": 77,
+      "errors": [],
+      "supplementErrors": []
+    },
+    "2026-12-28": {
+      "status": "success",
+      "source": "google-scholar+crossref",
+      "crawledAt": "2026-12-28T17:04:44Z",
+      "paperCount": 0,
+      "scannedScholarResults": 110,
+      "scannedCrossrefResults": 335,
       "errors": [],
       "supplementErrors": []
     }
@@ -966,50 +966,13 @@
       "summarySource": "crossref-abstract",
       "summaryGeneratedAt": "2026-11-29T17:10:46Z",
       "summaryPromptVersion": 3
-    },
-    {
-      "id": "eebeb7c660485a0f",
-      "title": "Sedimentary Evidence for Flood‐Driven Sediment Delivery From the Greenland Ice Sheet to Disko Bay Fjords",
-      "journal": "Geophysical Research Letters",
-      "authors": "Ian Delaney, Samuel Toucanne, Julia Wellner, Irina Overeem, Marjolein Gevers, Brahimsamba Bomou, J. Paul Liu, Ethan Pierce, Brandee Carlson, Loïc Biderbost, Faye Perchanok, Jules Bredon, Kristian K. Kjeldsen, Samuel L. Jaccard",
-      "link": "https://doi.org/10.1029/2025gl120784",
-      "doi": "10.1029/2025gl120784",
-      "publicationDate": "2026-11-28",
-      "datePrecision": "day",
-      "dateSource": "crossref:published-online",
-      "matchedKeywords": [
-        "floods"
-      ],
-      "summaryZh": "新在哪里：把格陵兰冰盖排沙从“气候控制的连续过程”扩展为“气候背景叠加偶发高量洪水事件”，并用沉积岩芯识别出洪水层。\n有意思的现象：两个峡湾中洪水事件层可占研究时段沉积质量的20%和39%，单次事件输沙量可能超过流域正常年侵蚀量。\n怎么解释：作者以岩芯中事件层的沉积特征及离冰川由近到远的粒径变粗、分选变化梯度，解释为洪水相关沉积；这是基于沉积学证据的推断，摘要未证明具体洪水触发机制。\n为什么重要：提示冰盖排沙受气候强迫和气候二阶效应引发的偶发洪水共同控制，评估峡湾沉积、碳埋藏及冰下洪水频率时需计入这类高量事件。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-11-28T17:11:02Z",
-      "summaryPromptVersion": 3
-    },
-    {
-      "id": "bcf698061f6c436c",
-      "title": "Local Communication Networks as Tools for Flood‐Based Community Resilience: A Case Study of Six US Communities",
-      "journal": "Journal of Flood Risk Management",
-      "authors": "Jill A. Brown, Lakelyn E. Taylor, Kathy Vu, Schuyler DeBree, Joe Milazzo, Bryan Luukinen, Anne J. Jefferson, Chris Johns, Elizabeth M. B. Doran, Katie van Werkhoven, Brian G. Southwell",
-      "link": "https://doi.org/10.1111/jfr3.70292",
-      "doi": "10.1111/jfr3.70292",
-      "publicationDate": "2026-11-28",
-      "datePrecision": "day",
-      "dateSource": "crossref:published-online",
-      "matchedKeywords": [
-        "flood-human interaction",
-        "floods"
-      ],
-      "summaryZh": "新在哪里：把洪水预警信息流当作“自下而上”的本地传播网络来测绘，而非只看官方自上而下渠道；对全美东部6个社区做网络分析并给出可复制流程。\n有意思的现象：不同人口规模、地理和社会条件的社区形成了各自独特的“传播生态”，社交与本地媒体等渠道的使用方式存在差异，并暴露出各网络既有的强项与薄弱环节。\n怎么解释：作者用逐社区及两个聚合层级的网络分析，识别关键节点、实体与传播方式；摘要主要报告网络特征与强弱项，未给出机制或因果解释。\n为什么重要：为学者、实践者和社区伙伴提供可复制的预警传播网络测绘方法，用于发现信息流断点，改进洪水备灾、响应与社区韧性建设。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-11-28T17:11:06Z",
-      "summaryPromptVersion": 3
     }
   ],
   "backfillVersion": 2,
-  "backfillCompletedAt": "2026-12-28T02:26:44Z",
+  "backfillCompletedAt": "2026-12-28T17:04:44Z",
   "backfillRange": {
-    "from": "2026-11-28",
-    "to": "2026-12-27"
+    "from": "2026-11-29",
+    "to": "2026-12-28"
   },
   "backfillStats": {
     "status": "complete",
