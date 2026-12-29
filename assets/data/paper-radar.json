@@ -330,7 +330,11 @@
       "dateSource": "crossref:published-online",
       "matchedKeywords": [
         "floods"
-      ]
+      ],
+      "summaryZh": "新在哪里：提出语义—空间互补与恢复策略，用冻结的SAM3把“水/洪水”文本候选转成空间框再联合推理，无需额外训练或逐图人工提示，就能补全单文本提示漏检或空输出。\n有意思的现象：同一配置从近地面Deepflood迁移到航拍AIFloodSense，IoU从42.88%升至78.13%，空输出由34降到2；航拍精度还高于双文本、四文本基线，而IoU增益很小。\n怎么解释：作者用前景保留加条件恢复，把有效连通域转为空间框做文本—框联合推理，以预训练语义和候选位置扩展水体覆盖；摘要报告的是对比结果，未给出机制性因果证明。\n为什么重要：说明无需航拍专门标定即可提升洪水可见水体提取的完整性与可靠性，减少空输出，对洪水判读和应急制图有直接价值。",
+      "summarySource": "crossref-abstract",
+      "summaryGeneratedAt": "2026-12-29T16:53:39Z",
+      "summaryPromptVersion": 3
     },
     {
       "id": "af424c23c844e315",
@@ -973,5 +977,23 @@
   "backfillStats": {
     "status": "complete",
     "errors": []
+  },
+  "summaryPipeline": {
+    "lastGeneratedAt": "2026-12-29T16:53:39Z",
+    "lastCheckpointAt": "2026-12-29T16:53:39Z",
+    "generatedThisRun": 1,
+    "failedThisRun": 0,
+    "processedThisRun": 1,
+    "totalCandidatesThisRun": 1,
+    "sourceCounts": {
+      "crossref-abstract": 1
+    },
+    "mode": "question-led-four-point-guide-non-thinking",
+    "promptVersion": 3,
+    "maxAttemptsPerPaper": 10,
+    "failurePolicy": "continue-through-batch",
+    "thinkingMode": "disabled",
+    "checkpointEvery": 5,
+    "status": "complete"
   }
 }
