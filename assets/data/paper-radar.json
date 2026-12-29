@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-28T17:04:44Z",
+  "generatedAt": "2026-12-29T16:53:36Z",
   "timezone": "Asia/Shanghai",
-  "targetDate": "2026-12-28",
+  "targetDate": "2026-12-29",
   "windowDays": 30,
   "keywords": [
     "river modeling",
@@ -16,16 +16,6 @@
     "description": "Curated geoscience, hydrology, climate and Earth-observation journals, plus Nature, Science and PNAS."
   },
   "crawlHistory": {
-    "2026-11-29": {
-      "status": "success",
-      "source": "google-scholar+crossref",
-      "crawledAt": "2026-11-29T17:10:42Z",
-      "paperCount": 1,
-      "scannedScholarResults": 110,
-      "scannedCrossrefResults": 95,
-      "errors": [],
-      "supplementErrors": []
-    },
     "2026-11-30": {
       "status": "success",
       "source": "google-scholar+crossref",
@@ -315,9 +305,33 @@
       "scannedCrossrefResults": 335,
       "errors": [],
       "supplementErrors": []
+    },
+    "2026-12-29": {
+      "status": "success",
+      "source": "google-scholar+crossref",
+      "crawledAt": "2026-12-29T16:53:36Z",
+      "paperCount": 1,
+      "scannedScholarResults": 110,
+      "scannedCrossrefResults": 315,
+      "errors": [],
+      "supplementErrors": []
     }
   },
   "papers": [
+    {
+      "id": "010d0b98734b315f",
+      "title": "Water Extraction from Near-Ground and Aerial Flood Imagery Through Semantic–Spatial Coordination with SAM3",
+      "journal": "Remote Sensing",
+      "authors": "Jiajun He, Tianmin Deng",
+      "link": "https://doi.org/10.3390/rs0004771428",
+      "doi": "10.3390/rs0004771428",
+      "publicationDate": "2026-12-29",
+      "datePrecision": "day",
+      "dateSource": "crossref:published-online",
+      "matchedKeywords": [
+        "floods"
+      ]
+    },
     {
       "id": "af424c23c844e315",
       "title": "Assessing Sharp Transitions in Water Availability: A Framework to Reconcile Drought and Flood Dynamics",
@@ -948,31 +962,13 @@
       "summarySource": "title-only",
       "summaryGeneratedAt": "2026-11-30T16:05:50Z",
       "summaryPromptVersion": 3
-    },
-    {
-      "id": "443516c8f74af34b",
-      "title": "Flood Resilience for Existing Buildings: A Review of Practices, Challenges and Performance Assessment Methods",
-      "journal": "Journal of Flood Risk Management",
-      "authors": "Alexis Sutherland, Robyn Phipps, Aniebietabasi Ackley",
-      "link": "https://doi.org/10.1111/jfr3.70297",
-      "doi": "10.1111/jfr3.70297",
-      "publicationDate": "2026-11-29",
-      "datePrecision": "day",
-      "dateSource": "crossref:published-online",
-      "matchedKeywords": [
-        "floods"
-      ],
-      "summaryZh": "新在哪里：这是对建筑单体尺度洪水韧性策略的系统综述，从953篇中筛出112篇，首次集中梳理其重要性、实施考量与有效性，并指出该领域尚缺公认的性能量化方法。\n有意思的现象：综述发现两个明显空白：一是没有统一方法量化建筑尺度洪水韧性的表现，二是关于人的韧性与财产层面韧性之间关系的研究很少。\n怎么解释：作者未做机制分析，而是归纳出结果质量取决于情境特异性，并建议纳入本地与土著知识；这属于综述层面的判断，非因果证据。\n为什么重要：它提示洪水风险评估与减灾决策不能只靠传统工程措施或搬迁，但要把建筑尺度韧性纳入评估，需先建立可比的性能量化方法和人—财产韧性的关联研究。",
-      "summarySource": "crossref-abstract",
-      "summaryGeneratedAt": "2026-11-29T17:10:46Z",
-      "summaryPromptVersion": 3
     }
   ],
   "backfillVersion": 2,
-  "backfillCompletedAt": "2026-12-28T17:04:44Z",
+  "backfillCompletedAt": "2026-12-29T16:53:36Z",
   "backfillRange": {
-    "from": "2026-11-29",
-    "to": "2026-12-28"
+    "from": "2026-11-30",
+    "to": "2026-12-29"
   },
   "backfillStats": {
     "status": "complete",
