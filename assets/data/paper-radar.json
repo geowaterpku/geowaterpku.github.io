@@ -330,7 +330,11 @@
       "dateSource": "crossref:published-online",
       "matchedKeywords": [
         "hydroclimate"
-      ]
+      ],
+      "summaryZh": "新在哪里：首次用202个直接测年重建塔里木绿洲1.5万年演化，识别出三期扩张，并指出约3000 BP以来人类活动在径流受限下反而放大了绿洲扩张。\n有意思的现象：约3000 BP后水文条件趋紧，绿洲却因灌溉农业和社会政治组织而扩张，为丝路繁荣创造了有利环境；约1000 BP后干旱化与社会崩溃则伴随绿洲收缩。\n怎么解释：作者整合古气候、考古与历史资料，将绿洲扩张与灌溉农业强化和社会政治组织联系起来，属多证据关联推断，摘要未证明严格因果机制。\n为什么重要：说明干旱区绿洲演化不能只由水文气候解释，人类活动可突破水文约束，这对理解丝路兴衰及评估干旱区绿洲对气候变化的响应有直接意义。",
+      "summarySource": "openalex-abstract",
+      "summaryGeneratedAt": "2026-12-30T16:37:22Z",
+      "summaryPromptVersion": 3
     },
     {
       "id": "010d0b98734b315f",
@@ -955,5 +959,23 @@
   "backfillStats": {
     "status": "complete",
     "errors": []
+  },
+  "summaryPipeline": {
+    "lastGeneratedAt": "2026-12-30T16:37:22Z",
+    "lastCheckpointAt": "2026-12-30T16:37:22Z",
+    "generatedThisRun": 1,
+    "failedThisRun": 0,
+    "processedThisRun": 1,
+    "totalCandidatesThisRun": 1,
+    "sourceCounts": {
+      "openalex-abstract": 1
+    },
+    "mode": "question-led-four-point-guide-non-thinking",
+    "promptVersion": 3,
+    "maxAttemptsPerPaper": 10,
+    "failurePolicy": "continue-through-batch",
+    "thinkingMode": "disabled",
+    "checkpointEvery": 5,
+    "status": "complete"
   }
 }
